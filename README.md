@@ -22,7 +22,7 @@
   <img src="https://img.shields.io/badge/%20-TECH%20STACK-0B1B22?style=for-the-badge&logo=stackshare&logoColor=8FBAB0&labelColor=14252B"/>
 </h2>
 
-<img width="100%" src="./assets/techstack.svg" alt="Tech Stack — Frontend, Backend & Database, UI & Authentication, Tools & Platforms" />
+<img width="100%" src="./assets/techstack.svg?v=3" alt="Tech Stack — Frontend, Backend & Database, UI & Authentication, Tools & Platforms" />
 
 <img width="100%" src="./assets/divider.svg" alt="" />
 
