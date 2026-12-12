@@ -2,9 +2,7 @@
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=07151B&height=190&section=header&text=RAKIB&fontSize=72&fontColor=E8DDC7&fontAlignY=42&desc=FULL%20STACK%20DEVELOPER&descSize=16&descAlignY=70&descColor=8FBAB0" />
 
-<p>
-  <i>Building thoughtful digital experiences.</i>
-</p>
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Inter&size=20&duration=2800&pause=900&color=E8DDC7&background=07151B&center=true&vCenter=true&width=620&height=45&lines=Full+Stack+Developer;React+%C2%B7+Next.js+%C2%B7+TypeScript;Building+thoughtful+digital+experiences)](https://git.io/typing-svg)
 
 <a href="https://github.com/webrakib16">
   <img src="https://img.shields.io/badge/GitHub-webrakib16-14252B?style=flat-square&logo=github&logoColor=E8DDC7"/>
@@ -97,7 +95,7 @@ A market price tracking web application for monitoring daily essential product p
 
 **Stack:** React · TypeScript · API
 
-[View Project](#)
+[View Project](https://github.com/webrakib16/bazar-dor)
 
 </td>
 <td width="33%" valign="top">
@@ -108,7 +106,7 @@ A social development platform connecting communities through events and meaningf
 
 **Stack:** Next.js · TypeScript · MongoDB
 
-[View Project](#)
+[View Project](https://github.com/webrakib16/unitevia)
 
 </td>
 <td width="33%" valign="top">
@@ -131,6 +129,10 @@ A modern food ordering application designed to deliver a smooth ordering experie
 <h2>
   <img src="https://img.shields.io/badge/04-GITHUB%20ACTIVITY-C49A62?style=flat-square"/>
 </h2>
+
+<img width="100%" src="./profile-3d-contrib/rakib-3d.svg" alt="3D contribution graph" />
+
+<br/>
 
 <div align="center">
 

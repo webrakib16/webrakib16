@@ -1,0 +1,11 @@
+{
+  "type": "normal",
+  "fileName": "rakib-3d.svg",
+  "backgroundColor": "#07151B",
+  "foregroundColor": "#E8DDC7",
+  "strongColor": "#C49A62",
+  "weakColor": "#8A9999",
+  "radarColor": "#C49A62",
+  "growingAnimation": true,
+  "contribColors": ["#14252B", "#1d3a3a", "#2d5a55", "#4d8a7e", "#8FBAB0"]
+}
