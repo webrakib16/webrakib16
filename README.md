@@ -26,12 +26,10 @@
 
 <!-- ABOUT ME -->
 <h2>
-  <img src="https://img.shields.io/badge/01-ABOUT%20ME-C49A62?style=flat-square"/>
+  <img src="https://img.shields.io/badge/%20-ABOUT%20ME-0B1B22?style=for-the-badge&logo=readme&logoColor=E8DDC7&labelColor=14252B"/>
 </h2>
 
-I develop full-stack web applications using **React, Next.js, Node.js, and MongoDB**, with a focus on building practical and efficient solutions.
-
-Currently expanding my knowledge in **AI Engineering**.
+I develop full-stack web applications using **React, Next.js, Node.js, and MongoDB**, with a focus on building practical and efficient solutions. Currently expanding my knowledge in **AI Engineering**.
 
 <br/>
 <img width="100%" src="./assets/divider.svg" alt="" />
@@ -39,78 +37,10 @@ Currently expanding my knowledge in **AI Engineering**.
 
 <!-- TECH STACK -->
 <h2>
-  <img src="https://img.shields.io/badge/02-TECH%20STACK-C49A62?style=flat-square"/>
+  <img src="https://img.shields.io/badge/%20-TECH%20STACK-0B1B22?style=for-the-badge&logo=stackshare&logoColor=8FBAB0&labelColor=14252B"/>
 </h2>
 
-<table width="100%">
-<tr>
-<td width="25%" valign="top" align="center">
-
-**〈/〉 FRONTEND**
-
-<table>
-<tr>
-<td align="center" width="76"><img src="./assets/icons/js.svg" width="34" height="34" alt="JavaScript"/><br/><sub>JavaScript</sub></td>
-<td align="center" width="76"><img src="./assets/icons/ts.svg" width="34" height="34" alt="TypeScript"/><br/><sub>TypeScript</sub></td>
-</tr>
-<tr>
-<td align="center" width="76"><img src="./assets/icons/react.svg" width="34" height="34" alt="React"/><br/><sub>React</sub></td>
-<td align="center" width="76"><img src="./assets/icons/nextjs.svg" width="34" height="34" alt="Next.js"/><br/><sub>Next.js</sub></td>
-</tr>
-<tr>
-<td align="center" width="76" colspan="2"><img src="./assets/icons/tailwind.svg" width="34" height="34" alt="Tailwind CSS"/><br/><sub>Tailwind CSS</sub></td>
-</tr>
-</table>
-
-</td>
-<td width="25%" valign="top" align="center">
-
-**◈ BACKEND & DATABASE**
-
-<table>
-<tr>
-<td align="center" width="76"><img src="./assets/icons/nodejs.svg" width="34" height="34" alt="Node.js"/><br/><sub>Node.js</sub></td>
-<td align="center" width="76"><img src="./assets/icons/express.svg" width="34" height="34" alt="Express.js"/><br/><sub>Express.js</sub></td>
-</tr>
-<tr>
-<td align="center" width="76" colspan="2"><img src="./assets/icons/mongodb.svg" width="34" height="34" alt="MongoDB"/><br/><sub>MongoDB</sub></td>
-</tr>
-</table>
-
-</td>
-<td width="25%" valign="top" align="center">
-
-**❖ UI & AUTH**
-
-<table>
-<tr>
-<td align="center" width="76"><img src="./assets/icons/shadcn.svg" width="34" height="34" alt="shadcn/ui"/><br/><sub>shadcn/ui</sub></td>
-<td align="center" width="76"><img src="./assets/icons/heroui.svg" width="34" height="34" alt="HeroUI"/><br/><sub>HeroUI</sub></td>
-</tr>
-<tr>
-<td align="center" width="76"><img src="./assets/icons/betterauth.svg" width="34" height="34" alt="Better Auth"/><br/><sub>Better Auth</sub></td>
-<td align="center" width="76"><img src="./assets/icons/googleoauth.svg" width="34" height="34" alt="Google OAuth"/><br/><sub>Google OAuth</sub></td>
-</tr>
-</table>
-
-</td>
-<td width="25%" valign="top" align="center">
-
-**⚒ TOOLS & PLATFORMS**
-
-<table>
-<tr>
-<td align="center" width="76"><img src="./assets/icons/github.svg" width="34" height="34" alt="GitHub"/><br/><sub>GitHub</sub></td>
-<td align="center" width="76"><img src="./assets/icons/vscode.svg" width="34" height="34" alt="VS Code"/><br/><sub>VS Code</sub></td>
-</tr>
-<tr>
-<td align="center" width="76" colspan="2"><img src="./assets/icons/vercel.svg" width="34" height="34" alt="Vercel"/><br/><sub>Vercel</sub></td>
-</tr>
-</table>
-
-</td>
-</tr>
-</table>
+<img width="100%" src="./assets/techstack.svg" alt="Tech Stack — Frontend, Backend & Database, UI & Authentication, Tools & Platforms" />
 
 <br/>
 <img width="100%" src="./assets/divider.svg" alt="" />
@@ -118,7 +48,7 @@ Currently expanding my knowledge in **AI Engineering**.
 
 <!-- FEATURED PROJECTS -->
 <h2>
-  <img src="https://img.shields.io/badge/03-FEATURED%20PROJECTS-C49A62?style=flat-square"/>
+  <img src="https://img.shields.io/badge/%20-FEATURED%20PROJECTS-0B1B22?style=for-the-badge&logo=vercel&logoColor=C49A62&labelColor=14252B"/>
 </h2>
 
 <table width="100%">
@@ -165,7 +95,7 @@ A modern food ordering application designed to deliver a smooth ordering experie
 
 <!-- GITHUB ACTIVITY -->
 <h2>
-  <img src="https://img.shields.io/badge/04-GITHUB%20ACTIVITY-C49A62?style=flat-square"/>
+  <img src="https://img.shields.io/badge/%20-GITHUB%20ACTIVITY-0B1B22?style=for-the-badge&logo=github&logoColor=8FBAB0&labelColor=14252B"/>
 </h2>
 
 <img width="100%" src="./profile-3d-contrib/rakib-3d.svg" alt="3D contribution graph" />
@@ -190,7 +120,7 @@ A modern food ordering application designed to deliver a smooth ordering experie
 
 <!-- CONNECT -->
 <h2>
-  <img src="https://img.shields.io/badge/05-CONNECT%20WITH%20ME-C49A62?style=flat-square"/>
+  <img src="https://img.shields.io/badge/%20-CONNECT%20WITH%20ME-0B1B22?style=for-the-badge&logo=linktree&logoColor=C49A62&labelColor=14252B"/>
 </h2>
 
 <div align="center">
