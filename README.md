@@ -58,21 +58,7 @@ I develop full-stack web applications using **React, Next.js, Node.js, and Mongo
   <img src="https://img.shields.io/badge/%20-GITHUB%20ACTIVITY-0B1B22?style=for-the-badge&logo=github&logoColor=8FBAB0&labelColor=14252B"/>
 </h2>
 
-<img width="100%" src="./profile-3d-contrib/rakib-3d.svg" alt="3D contribution graph" />
-
-<br/>
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=webrakib16&show_icons=true&hide_border=true&bg_color=07151B&title_color=E8DDC7&icon_color=8FBAB0&text_color=C7C5BC&rank_icon=github" />
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=webrakib16&layout=compact&hide_border=true&bg_color=07151B&title_color=E8DDC7&text_color=C7C5BC" />
-
-<br/>
-
-<img width="95%" src="https://streak-stats.demolab.com?user=webrakib16&hide_border=true&background=07151B&ring=C49A62&fire=C49A62&currStreakLabel=E8DDC7&sideLabels=8FBAB0&currStreakNum=E8DDC7&sideNums=E8DDC7&dates=8A9999" />
-
-</div>
+<img width="100%" src="./assets/activity.svg" alt="AKIB RAKIB — Development Activity" />
 
 <img width="100%" src="./assets/divider.svg" alt="" />
 
