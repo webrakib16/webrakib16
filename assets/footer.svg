@@ -1,37 +1,114 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 72" width="1200" height="72" role="img" aria-label="Footer wave">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 104" width="1200" height="104" role="img" aria-label="Thanks for visiting">
   <defs>
-    <linearGradient id="footerBg" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#07151B"/>
-      <stop offset="50%" stop-color="#0E1F26"/>
-      <stop offset="100%" stop-color="#07151B"/>
+    <linearGradient id="footerDeepBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#030A0E"/>
+      <stop offset="50%" stop-color="#07151B"/>
+      <stop offset="100%" stop-color="#0C1E25"/>
     </linearGradient>
-    <linearGradient id="waveStroke" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#8FBAB0" stop-opacity="0.1"/>
-      <stop offset="50%" stop-color="#C49A62" stop-opacity="0.65"/>
-      <stop offset="100%" stop-color="#8FBAB0" stop-opacity="0.1"/>
+
+    <radialGradient id="footerGlow" cx="50%" cy="55%" r="48%">
+      <stop offset="0%" stop-color="#8FBAB0" stop-opacity="0.16"/>
+      <stop offset="55%" stop-color="#C49A62" stop-opacity="0.07"/>
+      <stop offset="100%" stop-color="#030A0E" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="thanksSheen" x1="-100%" y1="0%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#E8DDC7"/>
+      <stop offset="40%" stop-color="#E8DDC7"/>
+      <stop offset="50%" stop-color="#C49A62"/>
+      <stop offset="58%" stop-color="#FFF7E6"/>
+      <stop offset="68%" stop-color="#E8DDC7"/>
+      <stop offset="100%" stop-color="#E8DDC7"/>
+      <animate attributeName="x1" values="-100%;220%" dur="6.5s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="0%;320%" dur="6.5s" repeatCount="indefinite"/>
     </linearGradient>
+
+    <linearGradient id="waveGold" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#C49A62" stop-opacity="0"/>
+      <stop offset="30%" stop-color="#C49A62" stop-opacity="0.45"/>
+      <stop offset="50%" stop-color="#E8DDC7" stop-opacity="0.65"/>
+      <stop offset="70%" stop-color="#8FBAB0" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#8FBAB0" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="waveTeal" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8FBAB0" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#8FBAB0" stop-opacity="0.38"/>
+      <stop offset="100%" stop-color="#8FBAB0" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="waveFillDeep" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#14252B" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#030A0E" stop-opacity="0.95"/>
+    </linearGradient>
+
+    <linearGradient id="centerRule" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8FBAB0" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#C49A62" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#8FBAB0" stop-opacity="0"/>
+    </linearGradient>
+
     <clipPath id="footerClip">
-      <rect x="0" y="0" width="1200" height="72" rx="10"/>
+      <rect x="0" y="0" width="1200" height="104" rx="12"/>
     </clipPath>
+
+    <style>
+      .thanks-txt {
+        font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+        font-size: 24px;
+        font-weight: 700;
+        letter-spacing: 3.5px;
+        fill: url(#thanksSheen);
+      }
+    </style>
   </defs>
 
   <g clip-path="url(#footerClip)">
-    <rect width="1200" height="72" fill="url(#footerBg)"/>
+    <rect width="1200" height="104" fill="url(#footerDeepBg)"/>
+    <rect width="1200" height="104" fill="url(#footerGlow)"/>
 
-    <path d="M0,42 Q300,18 600,42 T1200,42 L1200,72 L0,72 Z" fill="#14252B" fill-opacity="0.55">
-      <animate attributeName="d" dur="8s" repeatCount="indefinite"
-        values="M0,42 Q300,18 600,42 T1200,42 L1200,72 L0,72 Z;
-                M0,38 Q300,58 600,38 T1200,38 L1200,72 L0,72 Z;
-                M0,42 Q300,18 600,42 T1200,42 L1200,72 L0,72 Z"/>
+    <!-- Subtle Architectural Grid -->
+    <g stroke="#8FBAB0" stroke-opacity="0.04" stroke-width="1">
+      <line x1="200" y1="0" x2="200" y2="104"/>
+      <line x1="400" y1="0" x2="400" y2="104"/>
+      <line x1="600" y1="0" x2="600" y2="104"/>
+      <line x1="800" y1="0" x2="800" y2="104"/>
+      <line x1="1000" y1="0" x2="1000" y2="104"/>
+    </g>
+
+    <!-- Back Depth Wave -->
+    <path d="M0,66 C260,38 420,88 600,60 C780,32 940,84 1200,56 L1200,104 L0,104 Z" fill="url(#waveFillDeep)">
+      <animate attributeName="d" dur="9s" repeatCount="indefinite"
+        values="M0,66 C260,38 420,88 600,60 C780,32 940,84 1200,56 L1200,104 L0,104 Z;
+                M0,56 C260,84 420,38 600,68 C780,92 940,42 1200,68 L1200,104 L0,104 Z;
+                M0,66 C260,38 420,88 600,60 C780,32 940,84 1200,56 L1200,104 L0,104 Z"/>
     </path>
 
-    <path d="M0,46 Q300,62 600,46 T1200,46" fill="none" stroke="url(#waveStroke)" stroke-width="1.4">
-      <animate attributeName="d" dur="6s" repeatCount="indefinite"
-        values="M0,46 Q300,62 600,46 T1200,46;
-                M0,40 Q300,22 600,40 T1200,40;
-                M0,46 Q300,62 600,46 T1200,46"/>
+    <!-- Mid Teal Silk Wave -->
+    <path d="M0,72 C280,92 440,44 600,70 C760,94 920,48 1200,72" fill="none" stroke="url(#waveTeal)" stroke-width="1.2">
+      <animate attributeName="d" dur="7.5s" repeatCount="indefinite"
+        values="M0,72 C280,92 440,44 600,70 C760,94 920,48 1200,72;
+                M0,62 C280,44 440,90 600,62 C760,42 920,88 1200,62;
+                M0,72 C280,92 440,44 600,70 C760,94 920,48 1200,72"/>
     </path>
 
-    <rect x="0.5" y="0.5" width="1199" height="71" rx="10" fill="none" stroke="#8FBAB0" stroke-opacity="0.12"/>
+    <!-- Foreground Gold/Cream Crest -->
+    <path d="M0,78 C250,52 430,94 600,74 C770,54 950,92 1200,70" fill="none" stroke="url(#waveGold)" stroke-width="1.5">
+      <animate attributeName="d" dur="6.5s" repeatCount="indefinite"
+        values="M0,78 C250,52 430,94 600,74 C770,54 950,92 1200,70;
+                M0,70 C250,92 430,54 600,80 C770,94 950,52 1200,78;
+                M0,78 C250,52 430,94 600,74 C770,54 950,92 1200,70"/>
+    </path>
+
+    <!-- Centered Minimalist "Thanks for visiting..!" -->
+    <g transform="translate(600, 38)">
+      <line x1="-230" y1="-19" x2="230" y2="-19" stroke="url(#centerRule)" stroke-width="1"/>
+      <polygon points="-216,-4 -211,1 -216,6 -221,1" fill="none" stroke="#8FBAB0" stroke-opacity="0.7" stroke-width="1"/>
+      <text x="0" y="9" text-anchor="middle" class="thanks-txt">Thanks for visiting..!</text>
+      <polygon points="216,-4 221,1 216,6 211,1" fill="none" stroke="#8FBAB0" stroke-opacity="0.7" stroke-width="1"/>
+    </g>
+
+    <!-- Subtle Border Frame -->
+    <rect x="0.5" y="0.5" width="1199" height="103" rx="12" fill="none" stroke="#8FBAB0" stroke-opacity="0.12"/>
   </g>
 </svg>
