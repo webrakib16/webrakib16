@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 72" width="1200" height="72" role="img" aria-label="Footer wave">
+  <defs>
+    <linearGradient id="footerBg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#07151B"/>
+      <stop offset="50%" stop-color="#0E1F26"/>
+      <stop offset="100%" stop-color="#07151B"/>
+    </linearGradient>
+    <linearGradient id="waveStroke" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8FBAB0" stop-opacity="0.1"/>
+      <stop offset="50%" stop-color="#C49A62" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#8FBAB0" stop-opacity="0.1"/>
+    </linearGradient>
+    <clipPath id="footerClip">
+      <rect x="0" y="0" width="1200" height="72" rx="10"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#footerClip)">
+    <rect width="1200" height="72" fill="url(#footerBg)"/>
+
+    <path d="M0,42 Q300,18 600,42 T1200,42 L1200,72 L0,72 Z" fill="#14252B" fill-opacity="0.55">
+      <animate attributeName="d" dur="8s" repeatCount="indefinite"
+        values="M0,42 Q300,18 600,42 T1200,42 L1200,72 L0,72 Z;
+                M0,38 Q300,58 600,38 T1200,38 L1200,72 L0,72 Z;
+                M0,42 Q300,18 600,42 T1200,42 L1200,72 L0,72 Z"/>
+    </path>
+
+    <path d="M0,46 Q300,62 600,46 T1200,46" fill="none" stroke="url(#waveStroke)" stroke-width="1.4">
+      <animate attributeName="d" dur="6s" repeatCount="indefinite"
+        values="M0,46 Q300,62 600,46 T1200,46;
+                M0,40 Q300,22 600,40 T1200,40;
+                M0,46 Q300,62 600,46 T1200,46"/>
+    </path>
+
+    <rect x="0.5" y="0.5" width="1199" height="71" rx="10" fill="none" stroke="#8FBAB0" stroke-opacity="0.12"/>
+  </g>
+</svg>
