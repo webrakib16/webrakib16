@@ -34,18 +34,18 @@ I develop full-stack web applications using **React, Next.js, Node.js, and Mongo
 <table width="100%">
 <tr>
 <td width="33%" valign="top">
-  <a href="https://github.com/webrakib16/bazar-dor">
-    <img width="100%" src="./assets/project-bazardor.svg" alt="BazarDor — View Project" />
+  <a href="https://bazar-dor-h51v.vercel.app/">
+    <img width="100%" src="./assets/project-bazardor.svg" alt="BazarDor — Live Project" />
   </a>
 </td>
 <td width="33%" valign="top">
-  <a href="https://github.com/webrakib16/unitevia">
-    <img width="100%" src="./assets/project-unitevia.svg" alt="Unitevia — View Project" />
+  <a href="https://unitevia.vercel.app/">
+    <img width="100%" src="./assets/project-unitevia.svg" alt="Unitevia — Live Project" />
   </a>
 </td>
 <td width="33%" valign="top">
   <a href="https://pizzahub-azure.vercel.app/">
-    <img width="100%" src="./assets/project-pizzahub.svg" alt="PizzaHub — Live Preview" />
+    <img width="100%" src="./assets/project-pizzahub.svg" alt="PizzaHub — Live Project" />
   </a>
 </td>
 </tr>
