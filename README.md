@@ -13,7 +13,7 @@
   <img src="https://img.shields.io/badge/%20-ABOUT%20ME-0B1B22?style=for-the-badge&logo=readme&logoColor=E8DDC7&labelColor=14252B"/>
 </h2>
 
-I develop full-stack web applications using **React, Next.js, Node.js, and MongoDB**, with a focus on building practical and efficient solutions. Currently expanding my knowledge in **AI Engineering**.
+I develop full-stack web applications using **React, Next.js, Node.js, and MongoDB**, with a focus on building practical and efficient solutions. Currently expanding my knowledge in **Data Science, AL/ML & AI Engineering**.
 
 <img width="100%" src="./assets/divider.svg" alt="" />
 
@@ -34,37 +34,19 @@ I develop full-stack web applications using **React, Next.js, Node.js, and Mongo
 <table width="100%">
 <tr>
 <td width="33%" valign="top">
-
-### ◇ BazarDor
-
-A market price tracking web application for monitoring daily essential product prices.
-
-**Stack:** React · TypeScript · API
-
-[View Project →](https://github.com/webrakib16/bazar-dor)
-
+  <a href="https://github.com/webrakib16/bazar-dor">
+    <img width="100%" src="./assets/project-bazardor.svg" alt="BazarDor — View Project" />
+  </a>
 </td>
 <td width="33%" valign="top">
-
-### ◇ Unitevia
-
-A social development platform connecting communities through events and meaningful activities.
-
-**Stack:** Next.js · TypeScript · MongoDB
-
-[View Project →](https://github.com/webrakib16/unitevia)
-
+  <a href="https://github.com/webrakib16/unitevia">
+    <img width="100%" src="./assets/project-unitevia.svg" alt="Unitevia — View Project" />
+  </a>
 </td>
 <td width="33%" valign="top">
-
-### ◇ PizzaHub
-
-A modern food ordering application designed to deliver a smooth ordering experience.
-
-**Stack:** Next.js · React · Tailwind CSS
-
-[Live Preview →](https://pizzahub-azure.vercel.app/)
-
+  <a href="https://pizzahub-azure.vercel.app/">
+    <img width="100%" src="./assets/project-pizzahub.svg" alt="PizzaHub — Live Preview" />
+  </a>
 </td>
 </tr>
 </table>
