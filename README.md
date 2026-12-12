@@ -83,15 +83,7 @@ I develop full-stack web applications using **React, Next.js, Node.js, and Mongo
 
 <div align="center">
 
-<a href="https://github.com/webrakib16">
-  <img src="https://img.shields.io/badge/GitHub-07151B?style=for-the-badge&logo=github&logoColor=E8DDC7"/>
-</a>
-<a href="https://www.linkedin.com/in/webrakib16">
-  <img src="https://img.shields.io/badge/LinkedIn-07151B?style=for-the-badge&logo=linkedin&logoColor=8FBAB0"/>
-</a>
-<a href="https://my-portfolio-akib-rakib.vercel.app">
-  <img src="https://img.shields.io/badge/Portfolio-07151B?style=for-the-badge&logo=vercel&logoColor=E8DDC7"/>
-</a>
+<a href="https://github.com/webrakib16"><img src="./assets/social-github.svg" alt="GitHub" /></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/in/webrakib16"><img src="./assets/social-linkedin.svg" alt="LinkedIn" /></a>&nbsp;&nbsp;<a href="https://my-portfolio-akib-rakib.vercel.app"><img src="./assets/social-portfolio.svg" alt="Portfolio" /></a>
 
 <br/>
 
@@ -99,6 +91,6 @@ I develop full-stack web applications using **React, Next.js, Node.js, and Mongo
 
 <br/>
 
-<img width="100%" src="./assets/footer.svg" alt="Animated footer" />
+<img width="100%" src="./assets/footer.svg" alt="Thanks for visiting..!" />
 
 </div>

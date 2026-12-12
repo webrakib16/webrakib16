@@ -1,16 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 104" width="1200" height="104" role="img" aria-label="Thanks for visiting">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 116" width="1200" height="116" role="img" aria-label="Thanks for visiting">
   <defs>
-    <linearGradient id="footerDeepBg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#030A0E"/>
-      <stop offset="50%" stop-color="#07151B"/>
-      <stop offset="100%" stop-color="#0C1E25"/>
+    <linearGradient id="footerCard" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0C1E25"/>
+      <stop offset="50%" stop-color="#08161C"/>
+      <stop offset="100%" stop-color="#061217"/>
     </linearGradient>
 
-    <radialGradient id="footerGlow" cx="50%" cy="55%" r="48%">
-      <stop offset="0%" stop-color="#8FBAB0" stop-opacity="0.16"/>
-      <stop offset="55%" stop-color="#C49A62" stop-opacity="0.07"/>
-      <stop offset="100%" stop-color="#030A0E" stop-opacity="0"/>
-    </radialGradient>
+    <linearGradient id="topSweep" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8FBAB0" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#C49A62" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#8FBAB0" stop-opacity="0"/>
+    </linearGradient>
 
     <linearGradient id="thanksSheen" x1="-100%" y1="0%" x2="0%" y2="0%">
       <stop offset="0%" stop-color="#E8DDC7"/>
@@ -31,25 +31,13 @@
       <stop offset="100%" stop-color="#8FBAB0" stop-opacity="0"/>
     </linearGradient>
 
-    <linearGradient id="waveTeal" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#8FBAB0" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#8FBAB0" stop-opacity="0.38"/>
-      <stop offset="100%" stop-color="#8FBAB0" stop-opacity="0"/>
-    </linearGradient>
-
-    <linearGradient id="waveFillDeep" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#14252B" stop-opacity="0.6"/>
+    <linearGradient id="waveFill" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#14252B" stop-opacity="0.55"/>
       <stop offset="100%" stop-color="#030A0E" stop-opacity="0.95"/>
     </linearGradient>
 
-    <linearGradient id="centerRule" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#8FBAB0" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#C49A62" stop-opacity="0.7"/>
-      <stop offset="100%" stop-color="#8FBAB0" stop-opacity="0"/>
-    </linearGradient>
-
     <clipPath id="footerClip">
-      <rect x="0" y="0" width="1200" height="104" rx="12"/>
+      <rect x="0" y="0" width="1194" height="108" rx="12"/>
     </clipPath>
 
     <style>
@@ -60,55 +48,53 @@
         letter-spacing: 3.5px;
         fill: url(#thanksSheen);
       }
+      .pulse {
+        animation: pulseAnim 2.6s ease-in-out infinite;
+      }
+      @keyframes pulseAnim {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.35; }
+      }
     </style>
   </defs>
 
+  <!-- 3D Extruded Shadow -->
+  <rect x="5" y="7" width="1194" height="108" rx="12" fill="#02070A"/>
+
+  <!-- Card Body -->
   <g clip-path="url(#footerClip)">
-    <rect width="1200" height="104" fill="url(#footerDeepBg)"/>
-    <rect width="1200" height="104" fill="url(#footerGlow)"/>
+    <rect x="0" y="0" width="1194" height="108" fill="url(#footerCard)"/>
 
-    <!-- Subtle Architectural Grid -->
-    <g stroke="#8FBAB0" stroke-opacity="0.04" stroke-width="1">
-      <line x1="200" y1="0" x2="200" y2="104"/>
-      <line x1="400" y1="0" x2="400" y2="104"/>
-      <line x1="600" y1="0" x2="600" y2="104"/>
-      <line x1="800" y1="0" x2="800" y2="104"/>
-      <line x1="1000" y1="0" x2="1000" y2="104"/>
-    </g>
-
-    <!-- Back Depth Wave -->
-    <path d="M0,66 C260,38 420,88 600,60 C780,32 940,84 1200,56 L1200,104 L0,104 Z" fill="url(#waveFillDeep)">
+    <!-- Smooth Bottom Silk Wave (well below text) -->
+    <path d="M0,84 C260,64 420,98 600,80 C780,62 940,96 1194,78 L1194,108 L0,108 Z" fill="url(#waveFill)">
       <animate attributeName="d" dur="9s" repeatCount="indefinite"
-        values="M0,66 C260,38 420,88 600,60 C780,32 940,84 1200,56 L1200,104 L0,104 Z;
-                M0,56 C260,84 420,38 600,68 C780,92 940,42 1200,68 L1200,104 L0,104 Z;
-                M0,66 C260,38 420,88 600,60 C780,32 940,84 1200,56 L1200,104 L0,104 Z"/>
+        values="M0,84 C260,64 420,98 600,80 C780,62 940,96 1194,78 L1194,108 L0,108 Z;
+                M0,78 C260,96 420,66 600,86 C780,100 940,66 1194,86 L1194,108 L0,108 Z;
+                M0,84 C260,64 420,98 600,80 C780,62 940,96 1194,78 L1194,108 L0,108 Z"/>
     </path>
 
-    <!-- Mid Teal Silk Wave -->
-    <path d="M0,72 C280,92 440,44 600,70 C760,94 920,48 1200,72" fill="none" stroke="url(#waveTeal)" stroke-width="1.2">
-      <animate attributeName="d" dur="7.5s" repeatCount="indefinite"
-        values="M0,72 C280,92 440,44 600,70 C760,94 920,48 1200,72;
-                M0,62 C280,44 440,90 600,62 C760,42 920,88 1200,62;
-                M0,72 C280,92 440,44 600,70 C760,94 920,48 1200,72"/>
+    <path d="M0,88 C260,68 420,100 600,84 C780,68 940,98 1194,82" fill="none" stroke="url(#waveGold)" stroke-width="1.4">
+      <animate attributeName="d" dur="7s" repeatCount="indefinite"
+        values="M0,88 C260,68 420,100 600,84 C780,68 940,98 1194,82;
+                M0,82 C260,98 420,70 600,90 C780,102 940,70 1194,90;
+                M0,88 C260,68 420,100 600,84 C780,68 940,98 1194,82"/>
     </path>
 
-    <!-- Foreground Gold/Cream Crest -->
-    <path d="M0,78 C250,52 430,94 600,74 C770,54 950,92 1200,70" fill="none" stroke="url(#waveGold)" stroke-width="1.5">
-      <animate attributeName="d" dur="6.5s" repeatCount="indefinite"
-        values="M0,78 C250,52 430,94 600,74 C770,54 950,92 1200,70;
-                M0,70 C250,92 430,54 600,80 C770,94 950,52 1200,78;
-                M0,78 C250,52 430,94 600,74 C770,54 950,92 1200,70"/>
-    </path>
+    <!-- Animated Top Light Sweep -->
+    <rect x="200" y="0.5" width="220" height="1.6" fill="url(#topSweep)">
+      <animate attributeName="x" values="40;934;40" dur="7.5s" repeatCount="indefinite"/>
+    </rect>
 
     <!-- Centered Minimalist "Thanks for visiting..!" -->
-    <g transform="translate(600, 38)">
-      <line x1="-230" y1="-19" x2="230" y2="-19" stroke="url(#centerRule)" stroke-width="1"/>
-      <polygon points="-216,-4 -211,1 -216,6 -221,1" fill="none" stroke="#8FBAB0" stroke-opacity="0.7" stroke-width="1"/>
+    <g transform="translate(597, 46)">
+      <polygon points="-216,-4 -210,2 -216,8 -222,2" fill="none" stroke="#C49A62" stroke-width="1.3"/>
+      <circle cx="-216" cy="2" r="1.6" fill="#8FBAB0" class="pulse"/>
       <text x="0" y="9" text-anchor="middle" class="thanks-txt">Thanks for visiting..!</text>
-      <polygon points="216,-4 221,1 216,6 211,1" fill="none" stroke="#8FBAB0" stroke-opacity="0.7" stroke-width="1"/>
+      <polygon points="216,-4 222,2 216,8 210,2" fill="none" stroke="#C49A62" stroke-width="1.3"/>
+      <circle cx="216" cy="2" r="1.6" fill="#8FBAB0" class="pulse"/>
     </g>
 
-    <!-- Subtle Border Frame -->
-    <rect x="0.5" y="0.5" width="1199" height="103" rx="12" fill="none" stroke="#8FBAB0" stroke-opacity="0.12"/>
+    <!-- Card Border -->
+    <rect x="0.5" y="0.5" width="1193" height="107" rx="12" fill="none" stroke="#8FBAB0" stroke-opacity="0.22"/>
   </g>
 </svg>
