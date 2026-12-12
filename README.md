@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="./assets/hero.svg" alt="AKIB RAKIB — Full Stack Developer" />
+<img width="100%" src="./assets/hero.svg?v=3" alt="AKIB RAKIB — Full Stack Developer" />
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=16&duration=3200&pause=1000&color=E8DDC7&background=07151B&center=true&vCenter=true&width=900&height=42&lines=Building+full-stack+applications+that+turn+ideas+into+real-world+solutions.;Designing%2C+developing%2C+and+refining+digital+experiences+through+code.;Growing+with+every+project%2C+challenge%2C+and+problem+solved.;Exploring+the+future+of+AI+Engineering%2C+Machine+Learning+%26+Intelligent+Automation.)](https://git.io/typing-svg)
 
@@ -13,7 +13,7 @@
   <img src="https://img.shields.io/badge/%20-ABOUT%20ME-0B1B22?style=for-the-badge&logo=readme&logoColor=E8DDC7&labelColor=14252B"/>
 </h2>
 
-<img width="100%" src="./assets/about.svg?v=2" alt="About Akib Rakib — Full-Stack Web Developer & AI Engineering" />
+<img width="100%" src="./assets/about.svg?v=3" alt="About Akib Rakib — Full-Stack Web Developer & AI Engineering" />
 
 <img width="100%" src="./assets/divider.svg" alt="" />
 
@@ -35,17 +35,17 @@
 <tr>
 <td width="33%" valign="top">
   <a href="https://bazar-dor-h51v.vercel.app/">
-    <img width="100%" src="./assets/project-bazardor.svg" alt="BazarDor — Live Project" />
+    <img width="100%" src="./assets/project-bazardor.svg?v=3" alt="BazarDor — Live Project" />
   </a>
 </td>
 <td width="33%" valign="top">
   <a href="https://unitevia.vercel.app/">
-    <img width="100%" src="./assets/project-unitevia.svg" alt="Unitevia — Live Project" />
+    <img width="100%" src="./assets/project-unitevia.svg?v=3" alt="Unitevia — Live Project" />
   </a>
 </td>
 <td width="33%" valign="top">
   <a href="https://pizzahub-azure.vercel.app/">
-    <img width="100%" src="./assets/project-pizzahub.svg" alt="PizzaHub — Live Project" />
+    <img width="100%" src="./assets/project-pizzahub.svg?v=3" alt="PizzaHub — Live Project" />
   </a>
 </td>
 </tr>
@@ -58,7 +58,7 @@
   <img src="https://img.shields.io/badge/%20-GITHUB%20ACTIVITY-0B1B22?style=for-the-badge&logo=github&logoColor=8FBAB0&labelColor=14252B"/>
 </h2>
 
-<img width="100%" src="./assets/activity.svg" alt="AKIB RAKIB — Development Activity" />
+<img width="100%" src="./assets/activity.svg?v=3" alt="AKIB RAKIB — Development Activity" />
 
 <img width="100%" src="./assets/divider.svg" alt="" />
 
@@ -73,10 +73,14 @@
 
 <br/>
 
+<img width="100%" src="./assets/footer.svg?v=3" alt="Thanks for visiting..!" />
+
+<br/>
+
 <i>Before time takes them away, cherish your parents and family. That's where heaven truly exists.</i>
 
 <br/>
 
-<img width="100%" src="./assets/footer.svg?v=2" alt="Thanks for visiting..!" />
+<img src="https://komarev.com/ghpvc/?username=webrakib16&label=PROFILE%20VIEWS&color=0B1B22&labelColor=14252B&style=for-the-badge" alt="Profile Views" />
 
 </div>

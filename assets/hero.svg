@@ -72,10 +72,10 @@
       }
       .tag {
         font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
-        font-size: 14px;
+        font-size: 15.5px;
         font-weight: 400;
         letter-spacing: 0.3px;
-        fill: #9AA8A8;
+        fill: #B0BEBE;
       }
       .node-txt {
         font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;

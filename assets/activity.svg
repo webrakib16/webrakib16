@@ -39,72 +39,72 @@
       }
       .hd-sub {
         font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
-        font-size: 13.5px;
-        fill: #8A9999;
+        font-size: 15.5px;
+        fill: #9AA8A8;
       }
       .stat-lbl {
         font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
-        font-size: 11px;
+        font-size: 12.5px;
         font-weight: 600;
         letter-spacing: 1.2px;
-        fill: #8A9999;
+        fill: #9AA8A8;
       }
       .stat-val {
         font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
-        font-size: 28px;
+        font-size: 30px;
         font-weight: 800;
         fill: #E8DDC7;
       }
       .stat-val-accent {
         font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
-        font-size: 28px;
+        font-size: 30px;
         font-weight: 800;
         fill: #C49A62;
       }
       .sec-title {
         font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
-        font-size: 16.5px;
+        font-size: 18px;
         font-weight: 700;
         letter-spacing: 0.8px;
         fill: #E8DDC7;
       }
       .sec-sub {
         font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
-        font-size: 12px;
-        fill: #8A9999;
+        font-size: 13.5px;
+        fill: #9AA8A8;
       }
       .lang-name {
         font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
-        font-size: 13.5px;
+        font-size: 15.5px;
         font-weight: 500;
-        fill: #C7C5BC;
+        fill: #D5D3CA;
       }
       .lang-pct {
         font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
-        font-size: 12.5px;
-        fill: #8A9999;
+        font-size: 14px;
+        fill: #9AA8A8;
       }
       .proj-name {
         font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
-        font-size: 15px;
+        font-size: 16.5px;
         font-weight: 700;
         fill: #E8DDC7;
       }
       .proj-desc {
         font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
-        font-size: 12px;
-        fill: #8A9999;
+        font-size: 13.5px;
+        fill: #9AA8A8;
       }
       .proj-meta {
         font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
-        font-size: 11px;
+        font-size: 12.5px;
         fill: #8FBAB0;
-        opacity: 0.85;
+        opacity: 0.9;
       }
       .foot-txt {
         font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
-        font-size: 11.5px;
-        fill: #6E8080;
+        font-size: 13px;
+        fill: #7E9090;
       }
     </style>
   </defs>
