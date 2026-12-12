@@ -4,7 +4,7 @@
 
 <br/>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=20&duration=3200&pause=1000&color=E8DDC7&center=true&vCenter=true&width=1000&height=46&lines=Building+full-stack+applications+that+turn+ideas+into+real-world+solutions.;Designing%2C+developing%2C+and+refining+digital+experiences+through+code.;Growing+with+every+project%2C+challenge%2C+and+problem+solved.;Exploring+the+future+of+AI+Engineering%2C+Machine+Learning+%26+Intelligent+Automation.)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=20&duration=3200&pause=1000&color=E8DDC7&center=true&vCenter=true&width=1000&height=58&lines=Building+full-stack+applications+that+turn+ideas+into+real-world+solutions.;Designing%2C+developing%2C+and+refining+digital+experiences+through+code.;Growing+with+every+project%2C+challenge%2C+and+problem+solved.;Exploring+the+future+of+AI+Engineering%2C+Machine+Learning+%26+Intelligent+Automation.)](https://git.io/typing-svg)
 
 </div>
 
