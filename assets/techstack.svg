@@ -1,314 +1,276 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 470" width="1200" height="470" role="img" aria-label="Tech Stack — Akib Rakib">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 426" width="1200" height="426" role="img" aria-label="Tech Stack — Akib Rakib">
   <defs>
     <linearGradient id="tsBg" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#030A0E"/>
       <stop offset="52%" stop-color="#07151B"/>
-      <stop offset="100%" stop-color="#0C1E25"/>
+      <stop offset="100%" stop-color="#0B1C23"/>
     </linearGradient>
 
-    <radialGradient id="tsGlow" cx="50%" cy="50%" r="55%">
-      <stop offset="0%" stop-color="#8FBAB0" stop-opacity="0.10"/>
-      <stop offset="55%" stop-color="#C49A62" stop-opacity="0.04"/>
-      <stop offset="100%" stop-color="#030A0E" stop-opacity="0"/>
-    </radialGradient>
+    <linearGradient id="cardFace" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0C1E25"/>
+      <stop offset="100%" stop-color="#071318"/>
+    </linearGradient>
 
-    <linearGradient id="hSweep" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#C49A62" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#C49A62" stop-opacity="0.85"/>
+    <linearGradient id="tileFace" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#11262E"/>
+      <stop offset="100%" stop-color="#08151B"/>
+    </linearGradient>
+
+    <linearGradient id="goldTealBar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#C49A62" stop-opacity="0.85"/>
+      <stop offset="55%" stop-color="#8FBAB0" stop-opacity="0.45"/>
       <stop offset="100%" stop-color="#8FBAB0" stop-opacity="0"/>
     </linearGradient>
 
-    <clipPath id="tsClip">
-      <rect x="0" y="0" width="1200" height="470" rx="12"/>
-    </clipPath>
+    <linearGradient id="borderSweep" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8FBAB0" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#C49A62" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#8FBAB0" stop-opacity="0"/>
+    </linearGradient>
 
     <style>
-      .cat-title {
-        font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
-        font-size: 22px;
-        font-weight: 800;
-        letter-spacing: 1.5px;
-        fill: #E8DDC7;
-      }
-      .cat-sub {
-        font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
-        font-size: 12.5px;
-        font-weight: 500;
-        fill: #8FBAB0;
-        opacity: 0.9;
-      }
-      .cat-desc {
-        font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
-        font-size: 13px;
-        fill: #9AA8A8;
-      }
-      .pill-text {
+      .card-title {
         font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
-        font-size: 11px;
-        font-weight: 600;
+        font-size: 13.5px;
+        font-weight: 700;
+        letter-spacing: 2.2px;
         fill: #E8DDC7;
       }
-      .pulse-node {
-        animation: nodePulse 2.8s ease-in-out infinite;
+      .card-tag {
+        font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+        font-size: 10.5px;
+        letter-spacing: 1.2px;
+        fill: #8FBAB0;
+        opacity: 0.8;
       }
-      .float-icons {
-        animation: iconBreath 5s ease-in-out infinite;
+      .tile-name {
+        font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+        font-size: 11.5px;
+        font-weight: 500;
+        fill: #C7C5BC;
       }
-      @keyframes nodePulse {
+      .pulse {
+        animation: pulseAnim 2.6s ease-in-out infinite;
+      }
+      @keyframes pulseAnim {
         0%, 100% { opacity: 1; }
         50% { opacity: 0.35; }
-      }
-      @keyframes iconBreath {
-        0%, 100% { transform: translateY(0px); }
-        50% { transform: translateY(-2.5px); }
       }
     </style>
   </defs>
 
-  <g clip-path="url(#tsClip)">
-    <rect width="1200" height="470" fill="url(#tsBg)"/>
-    <rect width="1200" height="470" fill="url(#tsGlow)"/>
+  <!-- Outer Deep Frame -->
+  <rect width="1200" height="426" rx="14" fill="url(#tsBg)"/>
+  <rect x="0.5" y="0.5" width="1199" height="425" rx="14" fill="none" stroke="#8FBAB0" stroke-opacity="0.12"/>
 
-    <!-- 2x2 Architectural Dashed Grid Frame (Image 2 Style) -->
-    <rect x="18" y="18" width="1164" height="434" fill="none" stroke="#8FBAB0" stroke-opacity="0.18" stroke-width="1" stroke-dasharray="5 5"/>
-    <line x1="600" y1="18" x2="600" y2="452" stroke="#8FBAB0" stroke-opacity="0.18" stroke-width="1" stroke-dasharray="5 5"/>
-    <line x1="18" y1="235" x2="1182" y2="235" stroke="#8FBAB0" stroke-opacity="0.18" stroke-width="1" stroke-dasharray="5 5"/>
-
-    <!-- Animated Light Pulse Along Center Horizontal Divider -->
-    <rect x="80" y="234.2" width="180" height="1.6" fill="url(#hSweep)">
-      <animate attributeName="x" values="30;990;30" dur="7.5s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0.2;0.95;0.2" dur="7.5s" repeatCount="indefinite"/>
+  <!-- ================= CARD 1: FRONTEND (Top Left) ================= -->
+  <g transform="translate(18, 18)">
+    <!-- 3D Extruded Shadow & Depth Base -->
+    <rect x="3" y="6" width="572" height="186" rx="12" fill="#02070A"/>
+    <rect x="0" y="0" width="572" height="186" rx="12" fill="url(#cardFace)" stroke="#8FBAB0" stroke-opacity="0.2" stroke-width="1"/>
+    <!-- Animated Top Highlight -->
+    <rect x="40" y="0" width="140" height="1.5" fill="url(#borderSweep)">
+      <animate attributeName="x" values="20;410;20" dur="7s" repeatCount="indefinite"/>
     </rect>
 
-    <!-- Corner & Intersection Brackets (├ ┼ ┤ ┌ ┐ └ ┘) -->
-    <g stroke="#E8DDC7" stroke-width="2.2" fill="none">
-      <!-- Outer Corners -->
-      <polyline points="18,34 18,18 34,18"/>
-      <polyline points="1166,18 1182,18 1182,34"/>
-      <polyline points="18,436 18,452 34,452"/>
-      <polyline points="1166,452 1182,452 1182,436"/>
-      <!-- Top & Bottom Center T-Junctions -->
-      <line x1="588" y1="18" x2="612" y2="18"/>
-      <line x1="600" y1="18" x2="600" y2="30"/>
-      <line x1="588" y1="452" x2="612" y2="452"/>
-      <line x1="600" y1="440" x2="600" y2="452"/>
-      <!-- Left & Right Middle T-Junctions -->
-      <line x1="18" y1="223" x2="18" y2="247"/>
-      <line x1="18" y1="235" x2="30" y2="235"/>
-      <line x1="1182" y1="223" x2="1182" y2="247"/>
-      <line x1="1170" y1="235" x2="1182" y2="235"/>
-      <!-- Center Crosshair -->
-      <line x1="588" y1="235" x2="612" y2="235"/>
-      <line x1="600" y1="223" x2="600" y2="247"/>
-    </g>
-    <circle cx="600" cy="235" r="3" fill="#C49A62" class="pulse-node"/>
+    <!-- Header -->
+    <circle cx="26" cy="30" r="3.5" fill="#C49A62" class="pulse"/>
+    <text x="40" y="34.5" class="card-title">FRONTEND</text>
+    <text x="548" y="34" text-anchor="end" class="card-tag">CLIENT · UI</text>
+    <rect x="24" y="48" width="524" height="1.2" fill="url(#goldTealBar)"/>
 
-    <!-- ================= 01. FRONTEND (Top Left) ================= -->
-    <g transform="translate(46, 44)">
-      <text x="0" y="20" class="cat-title">FRONTEND</text>
-      <text x="0" y="42" class="cat-sub">Modern Interfaces &amp; Responsive Web Experiences</text>
-      <text x="0" y="68" class="cat-desc">Building fast, accessible, and interactive user interfaces.</text>
-
-      <!-- Rounded Icon Tiles -->
-      <g transform="translate(0, 86)" class="float-icons">
-        <!-- JS -->
-        <g transform="translate(0, 0)">
-          <rect x="0.5" y="0.5" width="35" height="35" rx="8.5" fill="#0B1B22" stroke="#8FBAB0" stroke-opacity="0.25"/>
-          <text x="18" y="23.5" text-anchor="middle" font-family="monospace" font-weight="800" font-size="14" fill="#F7DF1E">JS</text>
-        </g>
-        <!-- TS -->
-        <g transform="translate(46, 0)">
-          <rect x="0.5" y="0.5" width="35" height="35" rx="8.5" fill="#0B1B22" stroke="#8FBAB0" stroke-opacity="0.25"/>
-          <text x="18" y="23.5" text-anchor="middle" font-family="monospace" font-weight="800" font-size="14" fill="#3178C6">TS</text>
-        </g>
-        <!-- React -->
-        <g transform="translate(92, 0)">
-          <rect x="0.5" y="0.5" width="35" height="35" rx="8.5" fill="#0B1B22" stroke="#8FBAB0" stroke-opacity="0.25"/>
-          <circle cx="18" cy="18" r="2.3" fill="#61DAFB"/>
-          <ellipse cx="18" cy="18" rx="10.5" ry="4" fill="none" stroke="#61DAFB" stroke-width="1.2"/>
-          <ellipse cx="18" cy="18" rx="10.5" ry="4" fill="none" stroke="#61DAFB" stroke-width="1.2" transform="rotate(60 18 18)"/>
-          <ellipse cx="18" cy="18" rx="10.5" ry="4" fill="none" stroke="#61DAFB" stroke-width="1.2" transform="rotate(120 18 18)"/>
-        </g>
-        <!-- Next.js -->
-        <g transform="translate(138, 0)">
-          <rect x="0.5" y="0.5" width="35" height="35" rx="8.5" fill="#0B1B22" stroke="#8FBAB0" stroke-opacity="0.25"/>
-          <circle cx="18" cy="18" r="10" fill="none" stroke="#E8DDC7" stroke-width="1.4"/>
-          <path d="M13.5 22.8V13.2l9.5 11.8M22.5 13.2v6.8" fill="none" stroke="#E8DDC7" stroke-width="1.5" stroke-linecap="round"/>
-        </g>
-        <!-- Tailwind -->
-        <g transform="translate(184, 0)">
-          <rect x="0.5" y="0.5" width="35" height="35" rx="8.5" fill="#0B1B22" stroke="#8FBAB0" stroke-opacity="0.25"/>
-          <path d="M10.5 15.8c1.4-2.8 3.3-4.2 5.7-4.2 3.3 0 3.8 2.4 5.5 2.8 1.1.3 2.1-.1 3-1.4-1.4 2.8-3.3 4.2-5.7 4.2-3.3 0-3.8-2.4-5.5-2.8-1.1-.3-2.1.1-3 1.4zm-3.8 5.6c1.4-2.8 3.3-4.2 5.7-4.2 3.3 0 3.8 2.4 5.5 2.8 1.1.3 2.1-.1 3-1.4-1.4 2.8-3.3 4.2-5.7 4.2-3.3 0-3.8-2.4-5.5-2.8-1.1-.3-2.1.1-3 1.4z" fill="#38BDF8" transform="translate(2,0)"/>
-        </g>
+    <!-- 5 Tech Tiles (Icon + Name) -->
+    <g transform="translate(24, 68)">
+      <!-- 1. JavaScript -->
+      <g transform="translate(0, 0)">
+        <rect x="1" y="3" width="96" height="90" rx="10" fill="#030A0E"/>
+        <rect x="0" y="0" width="96" height="90" rx="10" fill="url(#tileFace)" stroke="#8FBAB0" stroke-opacity="0.22"/>
+        <text x="48" y="44" text-anchor="middle" font-family="monospace" font-weight="800" font-size="18" fill="#F7DF1E">JS</text>
+        <text x="48" y="72" text-anchor="middle" class="tile-name">JavaScript</text>
       </g>
-
-      <!-- Pill Badges -->
-      <g transform="translate(0, 136)">
-        <rect x="0" y="0" width="84" height="22" rx="11" fill="#0B1B22" stroke="#8FBAB0" stroke-opacity="0.28"/>
-        <text x="42" y="15" text-anchor="middle" class="pill-text">JavaScript</text>
-
-        <rect x="92" y="0" width="84" height="22" rx="11" fill="#0B1B22" stroke="#8FBAB0" stroke-opacity="0.28"/>
-        <text x="134" y="15" text-anchor="middle" class="pill-text">TypeScript</text>
-
-        <rect x="184" y="0" width="60" height="22" rx="11" fill="#0B1B22" stroke="#8FBAB0" stroke-opacity="0.28"/>
-        <text x="214" y="15" text-anchor="middle" class="pill-text">React</text>
-
-        <rect x="252" y="0" width="68" height="22" rx="11" fill="#0B1B22" stroke="#8FBAB0" stroke-opacity="0.28"/>
-        <text x="286" y="15" text-anchor="middle" class="pill-text">Next.js</text>
-
-        <rect x="328" y="0" width="102" height="22" rx="11" fill="#0B1B22" stroke="#8FBAB0" stroke-opacity="0.28"/>
-        <text x="379" y="15" text-anchor="middle" class="pill-text">Tailwind CSS</text>
+      <!-- 2. TypeScript -->
+      <g transform="translate(107, 0)">
+        <rect x="1" y="3" width="96" height="90" rx="10" fill="#030A0E"/>
+        <rect x="0" y="0" width="96" height="90" rx="10" fill="url(#tileFace)" stroke="#8FBAB0" stroke-opacity="0.22"/>
+        <text x="48" y="44" text-anchor="middle" font-family="monospace" font-weight="800" font-size="18" fill="#3178C6">TS</text>
+        <text x="48" y="72" text-anchor="middle" class="tile-name">TypeScript</text>
       </g>
-
-      <!-- Subtle Corner Chevron Box -->
-      <g transform="translate(494, 136)">
-        <rect x="0" y="0" width="24" height="24" fill="none" stroke="#8FBAB0" stroke-opacity="0.28"/>
-        <polyline points="7,10 12,15 17,10" fill="none" stroke="#C49A62" stroke-width="1.5" stroke-linecap="round"/>
+      <!-- 3. React -->
+      <g transform="translate(214, 0)">
+        <rect x="1" y="3" width="96" height="90" rx="10" fill="#030A0E"/>
+        <rect x="0" y="0" width="96" height="90" rx="10" fill="url(#tileFace)" stroke="#8FBAB0" stroke-opacity="0.22"/>
+        <g transform="translate(48, 36)">
+          <circle cx="0" cy="0" r="2.6" fill="#61DAFB"/>
+          <ellipse cx="0" cy="0" rx="12" ry="4.5" fill="none" stroke="#61DAFB" stroke-width="1.3"/>
+          <ellipse cx="0" cy="0" rx="12" ry="4.5" fill="none" stroke="#61DAFB" stroke-width="1.3" transform="rotate(60)"/>
+          <ellipse cx="0" cy="0" rx="12" ry="4.5" fill="none" stroke="#61DAFB" stroke-width="1.3" transform="rotate(120)"/>
+        </g>
+        <text x="48" y="72" text-anchor="middle" class="tile-name">React</text>
+      </g>
+      <!-- 4. Next.js -->
+      <g transform="translate(321, 0)">
+        <rect x="1" y="3" width="96" height="90" rx="10" fill="#030A0E"/>
+        <rect x="0" y="0" width="96" height="90" rx="10" fill="url(#tileFace)" stroke="#8FBAB0" stroke-opacity="0.22"/>
+        <g transform="translate(48, 36)">
+          <circle cx="0" cy="0" r="11.5" fill="none" stroke="#E8DDC7" stroke-width="1.5"/>
+          <path d="M-5 5.5V-5.5l11 13.5M5 -5.5v7.8" fill="none" stroke="#E8DDC7" stroke-width="1.6" stroke-linecap="round"/>
+        </g>
+        <text x="48" y="72" text-anchor="middle" class="tile-name">Next.js</text>
+      </g>
+      <!-- 5. Tailwind CSS -->
+      <g transform="translate(428, 0)">
+        <rect x="1" y="3" width="96" height="90" rx="10" fill="#030A0E"/>
+        <rect x="0" y="0" width="96" height="90" rx="10" fill="url(#tileFace)" stroke="#8FBAB0" stroke-opacity="0.22"/>
+        <path d="M40 33c1.6-3.2 3.8-4.8 6.5-4.8 3.8 0 4.3 2.7 6.3 3.2 1.3.3 2.4-.1 3.4-1.6-1.6 3.2-3.8 4.8-6.5 4.8-3.8 0-4.3-2.7-6.3-3.2-1.3-.3-2.4.1-3.4 1.6zm-4.4 6.4c1.6-3.2 3.8-4.8 6.5-4.8 3.8 0 4.3 2.7 6.3 3.2 1.3.3 2.4-.1 3.4-1.6-1.6 3.2-3.8 4.8-6.5 4.8-3.8 0-4.3-2.7-6.3-3.2-1.3-.3-2.4.1-3.4 1.6z" fill="#38BDF8" transform="translate(2, 1)"/>
+        <text x="48" y="72" text-anchor="middle" class="tile-name">Tailwind CSS</text>
       </g>
     </g>
+  </g>
 
-    <!-- ================= 02. BACKEND & DATABASE (Top Right) ================= -->
-    <g transform="translate(628, 44)">
-      <text x="0" y="20" class="cat-title">BACKEND &amp; DATABASE</text>
-      <text x="0" y="42" class="cat-sub">Server-Side Logic, APIs &amp; Data Layer</text>
-      <text x="0" y="68" class="cat-desc">Engineering scalable REST APIs, CRUD flows, and databases.</text>
+  <!-- ================= CARD 2: BACKEND & DATABASE (Top Right) ================= -->
+  <g transform="translate(610, 18)">
+    <rect x="3" y="6" width="572" height="186" rx="12" fill="#02070A"/>
+    <rect x="0" y="0" width="572" height="186" rx="12" fill="url(#cardFace)" stroke="#8FBAB0" stroke-opacity="0.2" stroke-width="1"/>
+    <rect x="380" y="0" width="140" height="1.5" fill="url(#borderSweep)">
+      <animate attributeName="x" values="410;20;410" dur="7s" repeatCount="indefinite"/>
+    </rect>
 
-      <!-- Rounded Icon Tiles -->
-      <g transform="translate(0, 86)" class="float-icons">
-        <!-- Node.js -->
-        <g transform="translate(0, 0)">
-          <rect x="0.5" y="0.5" width="35" height="35" rx="8.5" fill="#0B1B22" stroke="#8FBAB0" stroke-opacity="0.25"/>
-          <polygon points="18,7.5 27,12.8 27,23.2 18,28.5 9,23.2 9,12.8" fill="none" stroke="#68A063" stroke-width="1.65"/>
-          <text x="18" y="21.4" text-anchor="middle" font-family="monospace" font-weight="700" font-size="9" fill="#68A063">JS</text>
+    <circle cx="26" cy="30" r="3.5" fill="#8FBAB0" class="pulse"/>
+    <text x="40" y="34.5" class="card-title">BACKEND &amp; DATABASE</text>
+    <text x="548" y="34" text-anchor="end" class="card-tag">API · DATA</text>
+    <rect x="24" y="48" width="524" height="1.2" fill="url(#goldTealBar)"/>
+
+    <!-- 3 Tech Tiles -->
+    <g transform="translate(24, 68)">
+      <!-- 1. Node.js -->
+      <g transform="translate(0, 0)">
+        <rect x="1" y="3" width="112" height="90" rx="10" fill="#030A0E"/>
+        <rect x="0" y="0" width="112" height="90" rx="10" fill="url(#tileFace)" stroke="#8FBAB0" stroke-opacity="0.22"/>
+        <g transform="translate(56, 36)">
+          <polygon points="0,-12 10.4,-6 10.4,6 0,12 -10.4,6 -10.4,-6" fill="none" stroke="#68A063" stroke-width="1.7"/>
+          <text x="0" y="3.5" text-anchor="middle" font-family="monospace" font-weight="700" font-size="9.5" fill="#68A063">JS</text>
         </g>
-        <!-- Express.js -->
-        <g transform="translate(46, 0)">
-          <rect x="0.5" y="0.5" width="35" height="35" rx="8.5" fill="#0B1B22" stroke="#8FBAB0" stroke-opacity="0.25"/>
-          <text x="18" y="21.8" text-anchor="middle" font-family="monospace" font-weight="700" font-size="11.5" fill="#E8DDC7">ex</text>
-        </g>
-        <!-- MongoDB -->
-        <g transform="translate(92, 0)">
-          <rect x="0.5" y="0.5" width="35" height="35" rx="8.5" fill="#0B1B22" stroke="#8FBAB0" stroke-opacity="0.25"/>
-          <path d="M18 7.5c3.4 4 4.8 7.6 4.8 11 0 3.7-2.1 6.5-4.8 8.2-2.7-1.7-4.8-4.5-4.8-8.2C13.2 15.1 14.6 11.5 18 7.5z" fill="#47A248" fill-opacity="0.25" stroke="#47A248" stroke-width="1.55"/>
-          <line x1="18" y1="13.8" x2="18" y2="27.8" stroke="#47A248" stroke-width="1.35"/>
-        </g>
+        <text x="56" y="72" text-anchor="middle" class="tile-name">Node.js</text>
       </g>
-
-      <!-- Pill Badges -->
-      <g transform="translate(0, 136)">
-        <rect x="0" y="0" width="70" height="22" rx="11" fill="#0B1B22" stroke="#8FBAB0" stroke-opacity="0.28"/>
-        <text x="35" y="15" text-anchor="middle" class="pill-text">Node.js</text>
-
-        <rect x="78" y="0" width="88" height="22" rx="11" fill="#0B1B22" stroke="#8FBAB0" stroke-opacity="0.28"/>
-        <text x="122" y="15" text-anchor="middle" class="pill-text">Express.js</text>
-
-        <rect x="174" y="0" width="76" height="22" rx="11" fill="#0B1B22" stroke="#8FBAB0" stroke-opacity="0.28"/>
-        <text x="212" y="15" text-anchor="middle" class="pill-text">MongoDB</text>
+      <!-- 2. Express.js -->
+      <g transform="translate(126, 0)">
+        <rect x="1" y="3" width="112" height="90" rx="10" fill="#030A0E"/>
+        <rect x="0" y="0" width="112" height="90" rx="10" fill="url(#tileFace)" stroke="#8FBAB0" stroke-opacity="0.22"/>
+        <text x="56" y="42" text-anchor="middle" font-family="monospace" font-weight="700" font-size="16" fill="#E8DDC7">ex</text>
+        <text x="56" y="72" text-anchor="middle" class="tile-name">Express.js</text>
       </g>
-
-      <g transform="translate(494, 136)">
-        <rect x="0" y="0" width="24" height="24" fill="none" stroke="#8FBAB0" stroke-opacity="0.28"/>
-        <polyline points="7,10 12,15 17,10" fill="none" stroke="#C49A62" stroke-width="1.5" stroke-linecap="round"/>
-      </g>
-    </g>
-
-    <!-- ================= 03. UI & AUTHENTICATION (Bottom Left) ================= -->
-    <g transform="translate(46, 260)">
-      <text x="0" y="20" class="cat-title">UI &amp; AUTHENTICATION</text>
-      <text x="0" y="42" class="cat-sub">Component Systems &amp; Secure Access</text>
-      <text x="0" y="68" class="cat-desc">Crafting cohesive design systems with reliable authentication.</text>
-
-      <!-- Rounded Icon Tiles -->
-      <g transform="translate(0, 86)" class="float-icons">
-        <!-- shadcn/ui -->
-        <g transform="translate(0, 0)">
-          <rect x="0.5" y="0.5" width="35" height="35" rx="8.5" fill="#0B1B22" stroke="#8FBAB0" stroke-opacity="0.25"/>
-          <line x1="22" y1="11" x2="11" y2="22" stroke="#E8DDC7" stroke-width="2" stroke-linecap="round"/>
-          <line x1="25" y1="16" x2="16" y2="25" stroke="#E8DDC7" stroke-width="2" stroke-linecap="round"/>
+      <!-- 3. MongoDB -->
+      <g transform="translate(252, 0)">
+        <rect x="1" y="3" width="112" height="90" rx="10" fill="#030A0E"/>
+        <rect x="0" y="0" width="112" height="90" rx="10" fill="url(#tileFace)" stroke="#8FBAB0" stroke-opacity="0.22"/>
+        <g transform="translate(56, 36)">
+          <path d="M0 -12c3.8 4.4 5.4 8.5 5.4 12.2 0 4.2-2.4 7.4-5.4 9.2-3-1.8-5.4-5-5.4-9.2C-5.4 -3.5 -3.8 -7.6 0 -12z" fill="#47A248" fill-opacity="0.25" stroke="#47A248" stroke-width="1.6"/>
+          <line x1="0" y1="-5" x2="0" y2="10.5" stroke="#47A248" stroke-width="1.4"/>
         </g>
-        <!-- HeroUI -->
-        <g transform="translate(46, 0)">
-          <rect x="0.5" y="0.5" width="35" height="35" rx="8.5" fill="#0B1B22" stroke="#8FBAB0" stroke-opacity="0.25"/>
-          <polygon points="18,8 26,13 26,23 18,28 10,23 10,13" fill="#8FBAB0" fill-opacity="0.18" stroke="#8FBAB0" stroke-width="1.5"/>
-          <text x="18" y="21.5" text-anchor="middle" font-family="sans-serif" font-weight="800" font-size="11" fill="#E8DDC7">H</text>
-        </g>
-        <!-- Better Auth -->
-        <g transform="translate(92, 0)">
-          <rect x="0.5" y="0.5" width="35" height="35" rx="8.5" fill="#0B1B22" stroke="#8FBAB0" stroke-opacity="0.25"/>
-          <path d="M18 8l8 3.5v6c0 5-3.4 9.2-8 10.8-4.6-1.6-8-5.8-8-10.8v-6L18 8z" fill="#C49A62" fill-opacity="0.18" stroke="#C49A62" stroke-width="1.5"/>
-          <path d="M14.5 18l2.5 2.5 4.8-5" fill="none" stroke="#E8DDC7" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-        </g>
-        <!-- Google OAuth -->
-        <g transform="translate(138, 0)">
-          <rect x="0.5" y="0.5" width="35" height="35" rx="8.5" fill="#0B1B22" stroke="#8FBAB0" stroke-opacity="0.25"/>
-          <path d="M25.5 18.2c0-.6-.1-1.2-.2-1.7H18v3.3h4.2c-.2 1-.8 1.9-1.7 2.5v2.1h2.7c1.6-1.5 2.3-3.6 2.3-6.2z" fill="#4285F4"/>
-          <path d="M18 26c2.3 0 4.2-.8 5.6-2.1l-2.7-2.1c-.8.5-1.7.8-2.9.8-2.2 0-4.1-1.5-4.8-3.5h-2.8v2.2C11.8 24.1 14.7 26 18 26z" fill="#34A853"/>
-          <path d="M13.2 19.1c-.2-.5-.3-1.1-.3-1.6s.1-1.1.3-1.6v-2.2h-2.8C9.8 14.9 9.5 16.2 9.5 17.5s.3 2.6.9 3.8l2.8-2.2z" fill="#FBBC05"/>
-          <path d="M18 12.4c1.3 0 2.4.4 3.3 1.3l2.4-2.4C22.2 9.9 20.3 9 18 9c-3.3 0-6.2 1.9-7.6 4.7l2.8 2.2c.7-2 2.6-3.5 4.8-3.5z" fill="#EA4335"/>
-        </g>
-      </g>
-
-      <!-- Pill Badges -->
-      <g transform="translate(0, 136)">
-        <rect x="0" y="0" width="84" height="22" rx="11" fill="#0B1B22" stroke="#8FBAB0" stroke-opacity="0.28"/>
-        <text x="42" y="15" text-anchor="middle" class="pill-text">shadcn/ui</text>
-
-        <rect x="92" y="0" width="66" height="22" rx="11" fill="#0B1B22" stroke="#8FBAB0" stroke-opacity="0.28"/>
-        <text x="125" y="15" text-anchor="middle" class="pill-text">HeroUI</text>
-
-        <rect x="166" y="0" width="96" height="22" rx="11" fill="#0B1B22" stroke="#8FBAB0" stroke-opacity="0.28"/>
-        <text x="214" y="15" text-anchor="middle" class="pill-text">Better Auth</text>
-
-        <rect x="270" y="0" width="104" height="22" rx="11" fill="#0B1B22" stroke="#8FBAB0" stroke-opacity="0.28"/>
-        <text x="322" y="15" text-anchor="middle" class="pill-text">Google OAuth</text>
-      </g>
-
-      <g transform="translate(494, 136)">
-        <rect x="0" y="0" width="24" height="24" fill="none" stroke="#8FBAB0" stroke-opacity="0.28"/>
-        <polyline points="7,10 12,15 17,10" fill="none" stroke="#C49A62" stroke-width="1.5" stroke-linecap="round"/>
+        <text x="56" y="72" text-anchor="middle" class="tile-name">MongoDB</text>
       </g>
     </g>
+  </g>
 
-    <!-- ================= 04. TOOLS & PLATFORMS (Bottom Right) ================= -->
-    <g transform="translate(628, 260)">
-      <text x="0" y="20" class="cat-title">TOOLS &amp; PLATFORMS</text>
-      <text x="0" y="42" class="cat-sub">Version Control, Editor &amp; Deployment</text>
-      <text x="0" y="68" class="cat-desc">Streamlined developer workflow from code to production.</text>
+  <!-- ================= CARD 3: UI & AUTHENTICATION (Bottom Left) ================= -->
+  <g transform="translate(18, 222)">
+    <rect x="3" y="6" width="572" height="186" rx="12" fill="#02070A"/>
+    <rect x="0" y="0" width="572" height="186" rx="12" fill="url(#cardFace)" stroke="#8FBAB0" stroke-opacity="0.2" stroke-width="1"/>
+    <rect x="380" y="0" width="140" height="1.5" fill="url(#borderSweep)">
+      <animate attributeName="x" values="410;20;410" dur="8s" repeatCount="indefinite"/>
+    </rect>
 
-      <!-- Rounded Icon Tiles -->
-      <g transform="translate(0, 86)" class="float-icons">
-        <!-- GitHub -->
-        <g transform="translate(0, 0)">
-          <rect x="0.5" y="0.5" width="35" height="35" rx="8.5" fill="#0B1B22" stroke="#8FBAB0" stroke-opacity="0.25"/>
-          <path d="M18 9.5a8.5 8.5 0 0 0-2.7 16.6c.4.1.6-.2.6-.4v-1.5c-2.4.5-2.9-1-2.9-1-.4-1-1-1.3-1-1.3-.8-.5.1-.5.1-.5.9.1 1.3.9 1.3.9.8 1.3 2 .9 2.5.7.1-.6.3-.9.6-1.2-1.9-.2-3.9-1-3.9-4.3 0-.9.3-1.7.9-2.3-.1-.2-.4-1.1.1-2.3 0 0 .7-.2 2.4.9a8.2 8.2 0 0 1 4.4 0c1.7-1.1 2.4-.9 2.4-.9.5 1.2.2 2.1.1 2.3.6.6.9 1.4.9 2.3 0 3.3-2 4.1-3.9 4.3.3.3.6.8.6 1.6v2.4c0 .2.2.5.6.4A8.5 8.5 0 0 0 18 9.5z" fill="#E8DDC7"/>
+    <circle cx="26" cy="30" r="3.5" fill="#8FBAB0" class="pulse"/>
+    <text x="40" y="34.5" class="card-title">UI &amp; AUTHENTICATION</text>
+    <text x="548" y="34" text-anchor="end" class="card-tag">DESIGN · SECURITY</text>
+    <rect x="24" y="48" width="524" height="1.2" fill="url(#goldTealBar)"/>
+
+    <!-- 4 Tech Tiles -->
+    <g transform="translate(24, 68)">
+      <!-- 1. shadcn/ui -->
+      <g transform="translate(0, 0)">
+        <rect x="1" y="3" width="112" height="90" rx="10" fill="#030A0E"/>
+        <rect x="0" y="0" width="112" height="90" rx="10" fill="url(#tileFace)" stroke="#8FBAB0" stroke-opacity="0.22"/>
+        <g transform="translate(56, 36)">
+          <line x1="6" y1="-8" x2="-8" y2="6" stroke="#E8DDC7" stroke-width="2.2" stroke-linecap="round"/>
+          <line x1="9" y1="-2" x2="-2" y2="9" stroke="#E8DDC7" stroke-width="2.2" stroke-linecap="round"/>
         </g>
-        <!-- VS Code -->
-        <g transform="translate(46, 0)">
-          <rect x="0.5" y="0.5" width="35" height="35" rx="8.5" fill="#0B1B22" stroke="#8FBAB0" stroke-opacity="0.25"/>
-          <path d="M23.5 9.5l3.5 1.7v13.6l-3.5 1.7-9-8.5 9-8.5zm-12.5 5.2l3.2 3.3-3.2 3.3-1.5-.8v-5l1.5-.8z" fill="none" stroke="#38BDF8" stroke-width="1.6" stroke-linejoin="round"/>
-        </g>
-        <!-- Vercel -->
-        <g transform="translate(92, 0)">
-          <rect x="0.5" y="0.5" width="35" height="35" rx="8.5" fill="#0B1B22" stroke="#8FBAB0" stroke-opacity="0.25"/>
-          <polygon points="18,9.5 27,25 9,25" fill="#E8DDC7"/>
-        </g>
+        <text x="56" y="72" text-anchor="middle" class="tile-name">shadcn/ui</text>
       </g>
-
-      <!-- Pill Badges -->
-      <g transform="translate(0, 136)">
-        <rect x="0" y="0" width="68" height="22" rx="11" fill="#0B1B22" stroke="#8FBAB0" stroke-opacity="0.28"/>
-        <text x="34" y="15" text-anchor="middle" class="pill-text">GitHub</text>
-
-        <rect x="76" y="0" width="76" height="22" rx="11" fill="#0B1B22" stroke="#8FBAB0" stroke-opacity="0.28"/>
-        <text x="114" y="15" text-anchor="middle" class="pill-text">VS Code</text>
-
-        <rect x="160" y="0" width="68" height="22" rx="11" fill="#0B1B22" stroke="#8FBAB0" stroke-opacity="0.28"/>
-        <text x="194" y="15" text-anchor="middle" class="pill-text">Vercel</text>
+      <!-- 2. HeroUI -->
+      <g transform="translate(126, 0)">
+        <rect x="1" y="3" width="112" height="90" rx="10" fill="#030A0E"/>
+        <rect x="0" y="0" width="112" height="90" rx="10" fill="url(#tileFace)" stroke="#8FBAB0" stroke-opacity="0.22"/>
+        <g transform="translate(56, 36)">
+          <polygon points="0,-11 9.5,-5.5 9.5,5.5 0,11 -9.5,5.5 -9.5,-5.5" fill="#8FBAB0" fill-opacity="0.18" stroke="#8FBAB0" stroke-width="1.6"/>
+          <text x="0" y="4" text-anchor="middle" font-family="sans-serif" font-weight="800" font-size="12" fill="#E8DDC7">H</text>
+        </g>
+        <text x="56" y="72" text-anchor="middle" class="tile-name">HeroUI</text>
       </g>
+      <!-- 3. Better Auth -->
+      <g transform="translate(252, 0)">
+        <rect x="1" y="3" width="112" height="90" rx="10" fill="#030A0E"/>
+        <rect x="0" y="0" width="112" height="90" rx="10" fill="url(#tileFace)" stroke="#8FBAB0" stroke-opacity="0.22"/>
+        <g transform="translate(56, 36)">
+          <path d="M0 -11l9 4v6.5c0 5.5-3.8 10.2-9 12-5.2-1.8-9-6.5-9-12V-7l9-4z" fill="#C49A62" fill-opacity="0.18" stroke="#C49A62" stroke-width="1.6"/>
+          <path d="M-4 0.5l3 3 5.5-5.8" fill="none" stroke="#E8DDC7" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+        </g>
+        <text x="56" y="72" text-anchor="middle" class="tile-name">Better Auth</text>
+      </g>
+      <!-- 4. Google OAuth -->
+      <g transform="translate(378, 0)">
+        <rect x="1" y="3" width="112" height="90" rx="10" fill="#030A0E"/>
+        <rect x="0" y="0" width="112" height="90" rx="10" fill="url(#tileFace)" stroke="#8FBAB0" stroke-opacity="0.22"/>
+        <g transform="translate(56, 36) scale(1.15)">
+          <path d="M7.5 0.2c0-.6-.1-1.2-.2-1.7H0v3.3h4.2c-.2 1-.8 1.9-1.7 2.5v2.1h2.7C6.8 4.9 7.5 2.8 7.5 0.2z" fill="#4285F4"/>
+          <path d="M0 8c2.3 0 4.2-.8 5.6-2.1L2.9 3.8c-.8.5-1.7.8-2.9.8-2.2 0-4.1-1.5-4.8-3.5h-2.8v2.2C-6.2 6.1-3.3 8 0 8z" fill="#34A853"/>
+          <path d="M-4.8 1.1c-.2-.5-.3-1.1-.3-1.6s.1-1.1.3-1.6v-2.2h-2.8C-8.2-3.1-8.5-1.8-8.5-0.5s.3 2.6.9 3.8l2.8-2.2z" fill="#FBBC05"/>
+          <path d="M0-5.6c1.3 0 2.4.4 3.3 1.3l2.4-2.4C4.2-8.1 2.3-9 0-9-3.3-9-6.2-7.1-7.6-4.3l2.8 2.2C-4.1-4.1-2.2-5.6 0-5.6z" fill="#EA4335"/>
+        </g>
+        <text x="56" y="72" text-anchor="middle" class="tile-name">Google OAuth</text>
+      </g>
+    </g>
+  </g>
 
-      <g transform="translate(494, 136)">
-        <rect x="0" y="0" width="24" height="24" fill="none" stroke="#8FBAB0" stroke-opacity="0.28"/>
-        <polyline points="7,10 12,15 17,10" fill="none" stroke="#C49A62" stroke-width="1.5" stroke-linecap="round"/>
+  <!-- ================= CARD 4: TOOLS & PLATFORMS (Bottom Right) ================= -->
+  <g transform="translate(610, 222)">
+    <rect x="3" y="6" width="572" height="186" rx="12" fill="#02070A"/>
+    <rect x="0" y="0" width="572" height="186" rx="12" fill="url(#cardFace)" stroke="#8FBAB0" stroke-opacity="0.2" stroke-width="1"/>
+    <rect x="40" y="0" width="140" height="1.5" fill="url(#borderSweep)">
+      <animate attributeName="x" values="20;410;20" dur="8s" repeatCount="indefinite"/>
+    </rect>
+
+    <circle cx="26" cy="30" r="3.5" fill="#C49A62" class="pulse"/>
+    <text x="40" y="34.5" class="card-title">TOOLS &amp; PLATFORMS</text>
+    <text x="548" y="34" text-anchor="end" class="card-tag">WORKFLOW · CLOUD</text>
+    <rect x="24" y="48" width="524" height="1.2" fill="url(#goldTealBar)"/>
+
+    <!-- 3 Tech Tiles -->
+    <g transform="translate(24, 68)">
+      <!-- 1. GitHub -->
+      <g transform="translate(0, 0)">
+        <rect x="1" y="3" width="112" height="90" rx="10" fill="#030A0E"/>
+        <rect x="0" y="0" width="112" height="90" rx="10" fill="url(#tileFace)" stroke="#8FBAB0" stroke-opacity="0.22"/>
+        <g transform="translate(56, 36) scale(1.15)">
+          <path d="M0 -8.5a8.5 8.5 0 0 0-2.7 16.6c.4.1.6-.2.6-.4v-1.5c-2.4.5-2.9-1-2.9-1-.4-1-1-1.3-1-1.3-.8-.5.1-.5.1-.5.9.1 1.3.9 1.3.9.8 1.3 2 .9 2.5.7.1-.6.3-.9.6-1.2-1.9-.2-3.9-1-3.9-4.3 0-.9.3-1.7.9-2.3-.1-.2-.4-1.1.1-2.3 0 0 .7-.2 2.4.9a8.2 8.2 0 0 1 4.4 0c1.7-1.1 2.4-.9 2.4-.9.5 1.2.2 2.1.1 2.3.6.6.9 1.4.9 2.3 0 3.3-2 4.1-3.9 4.3.3.3.6.8.6 1.6v2.4c0 .2.2.5.6.4A8.5 8.5 0 0 0 0 -8.5z" fill="#E8DDC7"/>
+        </g>
+        <text x="56" y="72" text-anchor="middle" class="tile-name">GitHub</text>
+      </g>
+      <!-- 2. VS Code -->
+      <g transform="translate(126, 0)">
+        <rect x="1" y="3" width="112" height="90" rx="10" fill="#030A0E"/>
+        <rect x="0" y="0" width="112" height="90" rx="10" fill="url(#tileFace)" stroke="#8FBAB0" stroke-opacity="0.22"/>
+        <g transform="translate(56, 36) scale(1.15)">
+          <path d="M5.5 -8.5L9 -6.8V6.8L5.5 8.5l-9-8.5 9-8.5zM-7 -3.3L-3.8 0-7 3.3l-1.5-.8v-5l1.5-.8z" fill="none" stroke="#38BDF8" stroke-width="1.6" stroke-linejoin="round"/>
+        </g>
+        <text x="56" y="72" text-anchor="middle" class="tile-name">VS Code</text>
+      </g>
+      <!-- 3. Vercel -->
+      <g transform="translate(252, 0)">
+        <rect x="1" y="3" width="112" height="90" rx="10" fill="#030A0E"/>
+        <rect x="0" y="0" width="112" height="90" rx="10" fill="url(#tileFace)" stroke="#8FBAB0" stroke-opacity="0.22"/>
+        <polygon points="56,24 67,44 45,44" fill="#E8DDC7"/>
+        <text x="56" y="72" text-anchor="middle" class="tile-name">Vercel</text>
       </g>
     </g>
   </g>

@@ -2,27 +2,11 @@
 
 <img width="100%" src="./assets/hero.svg" alt="AKIB RAKIB — Full Stack Developer" />
 
-<br/>
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=19&duration=2600&pause=900&color=E8DDC7&background=07151B&center=true&vCenter=true&width=640&height=42&lines=Full+Stack+Developer;React+%C2%B7+Next.js+%C2%B7+Node.js+%C2%B7+MongoDB;Building+practical+%26+efficient+solutions)](https://git.io/typing-svg)
-
-<br/>
-
-<a href="https://github.com/webrakib16">
-  <img src="https://img.shields.io/badge/GitHub-webrakib16-14252B?style=flat-square&logo=github&logoColor=E8DDC7"/>
-</a>
-<a href="https://www.linkedin.com/in/webrakib16">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-14252B?style=flat-square&logo=linkedin&logoColor=8FBAB0"/>
-</a>
-<a href="https://my-portfolio-akib-rakib.vercel.app">
-  <img src="https://img.shields.io/badge/Portfolio-Explore-14252B?style=flat-square&logo=vercel&logoColor=E8DDC7"/>
-</a>
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=16&duration=3200&pause=1000&color=E8DDC7&background=07151B&center=true&vCenter=true&width=900&height=42&lines=Building+full-stack+applications+that+turn+ideas+into+real-world+solutions.;Designing%2C+developing%2C+and+refining+digital+experiences+through+code.;Growing+with+every+project%2C+challenge%2C+and+problem+solved.;Exploring+the+future+of+AI+Engineering%2C+Machine+Learning+%26+Intelligent+Automation.)](https://git.io/typing-svg)
 
 </div>
 
-<br/>
 <img width="100%" src="./assets/divider.svg" alt="" />
-<br/>
 
 <!-- ABOUT ME -->
 <h2>
@@ -31,9 +15,7 @@
 
 I develop full-stack web applications using **React, Next.js, Node.js, and MongoDB**, with a focus on building practical and efficient solutions. Currently expanding my knowledge in **AI Engineering**.
 
-<br/>
 <img width="100%" src="./assets/divider.svg" alt="" />
-<br/>
 
 <!-- TECH STACK -->
 <h2>
@@ -42,9 +24,7 @@ I develop full-stack web applications using **React, Next.js, Node.js, and Mongo
 
 <img width="100%" src="./assets/techstack.svg" alt="Tech Stack — Frontend, Backend & Database, UI & Authentication, Tools & Platforms" />
 
-<br/>
 <img width="100%" src="./assets/divider.svg" alt="" />
-<br/>
 
 <!-- FEATURED PROJECTS -->
 <h2>
@@ -89,9 +69,7 @@ A modern food ordering application designed to deliver a smooth ordering experie
 </tr>
 </table>
 
-<br/>
 <img width="100%" src="./assets/divider.svg" alt="" />
-<br/>
 
 <!-- GITHUB ACTIVITY -->
 <h2>
@@ -100,7 +78,7 @@ A modern food ordering application designed to deliver a smooth ordering experie
 
 <img width="100%" src="./profile-3d-contrib/rakib-3d.svg" alt="3D contribution graph" />
 
-<br/><br/>
+<br/>
 
 <div align="center">
 
@@ -108,15 +86,13 @@ A modern food ordering application designed to deliver a smooth ordering experie
 
 <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=webrakib16&layout=compact&hide_border=true&bg_color=07151B&title_color=E8DDC7&text_color=C7C5BC" />
 
-<br/><br/>
+<br/>
 
 <img width="95%" src="https://streak-stats.demolab.com?user=webrakib16&hide_border=true&background=07151B&ring=C49A62&fire=C49A62&currStreakLabel=E8DDC7&sideLabels=8FBAB0&currStreakNum=E8DDC7&sideNums=E8DDC7&dates=8A9999" />
 
 </div>
 
-<br/>
 <img width="100%" src="./assets/divider.svg" alt="" />
-<br/>
 
 <!-- CONNECT -->
 <h2>
@@ -135,11 +111,11 @@ A modern food ordering application designed to deliver a smooth ordering experie
   <img src="https://img.shields.io/badge/Portfolio-07151B?style=for-the-badge&logo=vercel&logoColor=E8DDC7"/>
 </a>
 
-<br/><br/>
+<br/>
 
 <i>Crafting practical, scalable systems — one line of code at a time.</i>
 
-<br/><br/>
+<br/>
 
 <img width="100%" src="./assets/footer.svg" alt="Animated footer" />
 
