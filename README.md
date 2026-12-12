@@ -10,7 +10,7 @@
 
 <!-- ABOUT ME -->
 <h2>
-  <img src="https://img.shields.io/badge/%20-ABOUT%20ME-0B1B22?style=for-the-badge&logo=readme&logoColor=E8DDC7&labelColor=14252B"/>
+  <img src="./assets/sec-about.svg" alt="About Me" />
 </h2>
 
 <img width="100%" src="./assets/about.svg?v=5" alt="About Akib Rakib — Full-Stack Web Developer & AI Engineering" />
@@ -19,7 +19,7 @@
 
 <!-- TECH STACK -->
 <h2>
-  <img src="https://img.shields.io/badge/%20-TECH%20STACK-0B1B22?style=for-the-badge&logo=stackshare&logoColor=8FBAB0&labelColor=14252B"/>
+  <img src="./assets/sec-techstack.svg" alt="Tech Stack" />
 </h2>
 
 <img width="100%" src="./assets/techstack.svg?v=3" alt="Tech Stack — Frontend, Backend & Database, UI & Authentication, Tools & Platforms" />
@@ -28,7 +28,7 @@
 
 <!-- FEATURED PROJECTS -->
 <h2>
-  <img src="https://img.shields.io/badge/%20-FEATURED%20PROJECTS-0B1B22?style=for-the-badge&logo=vercel&logoColor=C49A62&labelColor=14252B"/>
+  <img src="./assets/sec-projects.svg" alt="Featured Projects" />
 </h2>
 
 <table width="100%">
@@ -55,7 +55,7 @@
 
 <!-- GITHUB ACTIVITY -->
 <h2>
-  <img src="https://img.shields.io/badge/%20-GITHUB%20ACTIVITY-0B1B22?style=for-the-badge&logo=github&logoColor=8FBAB0&labelColor=14252B"/>
+  <img src="./assets/sec-activity.svg" alt="GitHub Activity" />
 </h2>
 
 <img width="100%" src="./assets/activity.svg?v=3" alt="AKIB RAKIB — Development Activity" />
@@ -64,7 +64,7 @@
 
 <!-- CONNECT -->
 <h2>
-  <img src="https://img.shields.io/badge/%20-CONNECT%20WITH%20ME-0B1B22?style=for-the-badge&logo=linktree&logoColor=C49A62&labelColor=14252B"/>
+  <img src="./assets/sec-connect.svg" alt="Connect With Me" />
 </h2>
 
 <div align="center">
