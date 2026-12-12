@@ -87,10 +87,10 @@ I develop full-stack web applications using **React, Next.js, Node.js, and Mongo
 
 <br/>
 
-<i>Crafting practical, scalable systems — one line of code at a time.</i>
+<i>Before time takes them away, cherish your parents and family. That's where heaven truly exists.</i>
 
 <br/>
 
-<img width="100%" src="./assets/footer.svg" alt="Thanks for visiting..!" />
+<img width="100%" src="./assets/footer.svg?v=2" alt="Thanks for visiting..!" />
 
 </div>
