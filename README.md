@@ -13,7 +13,7 @@
   <img src="https://img.shields.io/badge/%20-ABOUT%20ME-0B1B22?style=for-the-badge&logo=readme&logoColor=E8DDC7&labelColor=14252B"/>
 </h2>
 
-I develop full-stack web applications using **React, Next.js, Node.js, and MongoDB**, with a focus on building practical and efficient solutions. Currently expanding my knowledge in **Data Science, AL/ML & AI Engineering**.
+<img width="100%" src="./assets/about.svg?v=2" alt="About Akib Rakib — Full-Stack Web Developer & AI Engineering" />
 
 <img width="100%" src="./assets/divider.svg" alt="" />
 
