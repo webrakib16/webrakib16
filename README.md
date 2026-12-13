@@ -37,17 +37,17 @@
 <tr>
 <td width="33%" valign="top">
   <a href="https://bazar-dor-h51v.vercel.app/">
-    <img width="100%" src="./assets/project-bazardor.svg?v=3" alt="BazarDor — Live Project" />
+    <img width="100%" src="./assets/project-icons/project-bazardor.svg?v=3" alt="BazarDor — Live Project" />
   </a>
 </td>
 <td width="33%" valign="top">
   <a href="https://unitevia.vercel.app/">
-    <img width="100%" src="./assets/project-unitevia.svg?v=3" alt="Unitevia — Live Project" />
+    <img width="100%" src="./assets/project-icons/project-unitevia.svg?v=3" alt="Unitevia — Live Project" />
   </a>
 </td>
 <td width="33%" valign="top">
   <a href="https://pizzahub-azure.vercel.app/">
-    <img width="100%" src="./assets/project-pizzahub.svg?v=3" alt="PizzaHub — Live Project" />
+    <img width="100%" src="./assets/project-icons/project-pizzahub.svg?v=3" alt="PizzaHub — Live Project" />
   </a>
 </td>
 </tr>
@@ -71,7 +71,7 @@
 
 <div align="center">
 
-<a href="https://github.com/webrakib16"><img src="./assets/social-github.svg" alt="GitHub" /></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/in/webrakib16"><img src="./assets/social-linkedin.svg" alt="LinkedIn" /></a>&nbsp;&nbsp;<a href="https://my-portfolio-akib-rakib.vercel.app"><img src="./assets/social-portfolio.svg" alt="Portfolio" /></a>
+<a href="https://github.com/webrakib16"><img src="./assets/social-icons/social-github.svg" alt="GitHub" /></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/in/webrakib16"><img src="./assets/social-icons/social-linkedin.svg" alt="LinkedIn" /></a>&nbsp;&nbsp;<a href="https://my-portfolio-akib-rakib.vercel.app"><img src="./assets/social-icons/social-portfolio.svg" alt="Portfolio" /></a>
 
 <br/>
 
