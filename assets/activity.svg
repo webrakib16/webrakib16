@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 660" width="1200" height="660" role="img" aria-label="AKIB RAKIB — Development Activity">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 632" width="1200" height="632" role="img" aria-label="AKIB RAKIB — Development Activity">
   <defs>
     <linearGradient id="actBg" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#030A0E"/>
@@ -26,7 +26,7 @@
     </linearGradient>
 
     <clipPath id="actClip">
-      <rect x="0" y="0" width="1200" height="660" rx="16"/>
+      <rect x="0" y="0" width="1200" height="632" rx="16"/>
     </clipPath>
 
     <style>
@@ -36,11 +36,6 @@
         font-weight: 800;
         letter-spacing: 1px;
         fill: #8FBAB0;
-      }
-      .hd-sub {
-        font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
-        font-size: 15.5px;
-        fill: #9AA8A8;
       }
       .stat-lbl {
         font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
@@ -90,16 +85,10 @@
         font-weight: 700;
         fill: #E8DDC7;
       }
-      .proj-desc {
-        font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
-        font-size: 13.5px;
-        fill: #9AA8A8;
-      }
-      .proj-meta {
+      .proj-tag {
         font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
-        font-size: 12.5px;
+        font-size: 11.5px;
         fill: #8FBAB0;
-        opacity: 0.9;
       }
       .foot-txt {
         font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
@@ -111,43 +100,39 @@
 
   <g clip-path="url(#actClip)">
     <!-- Deep Canvas -->
-    <rect width="1200" height="660" fill="url(#actBg)"/>
-    <rect x="0.5" y="0.5" width="1199" height="659" rx="16" fill="none" stroke="#8FBAB0" stroke-opacity="0.16"/>
+    <rect width="1200" height="632" fill="url(#actBg)"/>
+    <rect x="0.5" y="0.5" width="1199" height="631" rx="16" fill="none" stroke="#8FBAB0" stroke-opacity="0.16"/>
 
-    <!-- Top Header -->
-    <text x="52" y="64" class="hd-title">AKIB RAKIB <tspan fill="#C49A62">/</tspan> DEVELOPMENT ACTIVITY</text>
-    <text x="52" y="90" class="hd-sub">Code · Projects · Learning · Continuous Improvement</text>
+    <!-- Top Header (Subtitle Removed) -->
+    <text x="52" y="60" class="hd-title">AKIB RAKIB <tspan fill="#C49A62">/</tspan> DEVELOPMENT ACTIVITY</text>
 
     <!-- Divider with Animated Glowing Orb -->
-    <line x1="52" y1="120" x2="1148" y2="120" stroke="url(#lineGrad)" stroke-width="1"/>
+    <line x1="52" y1="92" x2="1148" y2="92" stroke="url(#lineGrad)" stroke-width="1"/>
     <g>
-      <circle cx="0" cy="120" r="28" fill="url(#orbGlow)"/>
-      <circle cx="0" cy="120" r="3" fill="#E8DDC7"/>
+      <circle cx="0" cy="92" r="28" fill="url(#orbGlow)"/>
+      <circle cx="0" cy="92" r="3" fill="#E8DDC7"/>
       <animateTransform attributeName="transform" type="translate" values="180,0;1020,0;180,0" dur="8.5s" repeatCount="indefinite"/>
     </g>
 
     <!-- Inner Architectural Container -->
-    <rect x="36" y="148" width="1128" height="456" rx="18" fill="none" stroke="#8FBAB0" stroke-opacity="0.14" stroke-width="1"/>
+    <rect x="36" y="120" width="1128" height="456" rx="18" fill="none" stroke="#8FBAB0" stroke-opacity="0.14" stroke-width="1"/>
 
     <!-- ================= ROW 1: 3 STAT CARDS ================= -->
-    <!-- Card 1: Contributions -->
-    <g transform="translate(56, 168)">
+    <g transform="translate(56, 140)">
       <rect x="2" y="4" width="346" height="82" rx="12" fill="#02070A"/>
       <rect x="0" y="0" width="346" height="82" rx="12" fill="url(#boxBg)" stroke="#8FBAB0" stroke-opacity="0.2" stroke-width="1"/>
       <text x="22" y="29" class="stat-lbl">CONTRIBUTIONS</text>
       <text x="22" y="64" class="stat-val">217</text>
     </g>
 
-    <!-- Card 2: Current Streak -->
-    <g transform="translate(427, 168)">
+    <g transform="translate(427, 140)">
       <rect x="2" y="4" width="346" height="82" rx="12" fill="#02070A"/>
       <rect x="0" y="0" width="346" height="82" rx="12" fill="url(#boxBg)" stroke="#C49A62" stroke-opacity="0.32" stroke-width="1"/>
       <text x="22" y="29" class="stat-lbl">CURRENT STREAK</text>
       <text x="22" y="64" class="stat-val-accent">2 days</text>
     </g>
 
-    <!-- Card 3: Longest Streak -->
-    <g transform="translate(798, 168)">
+    <g transform="translate(798, 140)">
       <rect x="2" y="4" width="346" height="82" rx="12" fill="#02070A"/>
       <rect x="0" y="0" width="346" height="82" rx="12" fill="url(#boxBg)" stroke="#8FBAB0" stroke-opacity="0.2" stroke-width="1"/>
       <text x="22" y="29" class="stat-lbl">LONGEST STREAK</text>
@@ -155,24 +140,21 @@
     </g>
 
     <!-- ================= ROW 2: 3 STAT CARDS ================= -->
-    <!-- Card 4: Public Repositories -->
-    <g transform="translate(56, 266)">
+    <g transform="translate(56, 238)">
       <rect x="2" y="4" width="346" height="82" rx="12" fill="#02070A"/>
       <rect x="0" y="0" width="346" height="82" rx="12" fill="url(#boxBg)" stroke="#8FBAB0" stroke-opacity="0.2" stroke-width="1"/>
       <text x="22" y="29" class="stat-lbl">PUBLIC REPOSITORIES</text>
       <text x="22" y="64" class="stat-val">26</text>
     </g>
 
-    <!-- Card 5: Followers -->
-    <g transform="translate(427, 266)">
+    <g transform="translate(427, 238)">
       <rect x="2" y="4" width="346" height="82" rx="12" fill="#02070A"/>
       <rect x="0" y="0" width="346" height="82" rx="12" fill="url(#boxBg)" stroke="#8FBAB0" stroke-opacity="0.2" stroke-width="1"/>
       <text x="22" y="29" class="stat-lbl">FOLLOWERS</text>
       <text x="22" y="64" class="stat-val">20</text>
     </g>
 
-    <!-- Card 6: Stars & Forks -->
-    <g transform="translate(798, 266)">
+    <g transform="translate(798, 238)">
       <rect x="2" y="4" width="346" height="82" rx="12" fill="#02070A"/>
       <rect x="0" y="0" width="346" height="82" rx="12" fill="url(#boxBg)" stroke="#8FBAB0" stroke-opacity="0.2" stroke-width="1"/>
       <text x="22" y="29" class="stat-lbl">STARS · FORKS</text>
@@ -181,7 +163,7 @@
 
     <!-- ================= ROW 3: LANGUAGE FOCUS & RECENT PROJECTS ================= -->
     <!-- Left Panel: Language Focus -->
-    <g transform="translate(56, 366)">
+    <g transform="translate(56, 338)">
       <rect x="2" y="4" width="600" height="220" rx="14" fill="#02070A"/>
       <rect x="0" y="0" width="600" height="220" rx="14" fill="url(#boxBg)" stroke="#8FBAB0" stroke-opacity="0.2" stroke-width="1"/>
 
@@ -221,32 +203,40 @@
       <text x="572" y="193" text-anchor="end" class="lang-pct">2%</text>
     </g>
 
-    <!-- Right Panel: Recent Projects -->
-    <g transform="translate(676, 366)">
+    <!-- Right Panel: Clean, Simple Recent Projects List -->
+    <g transform="translate(676, 338)">
       <rect x="2" y="4" width="468" height="220" rx="14" fill="#02070A"/>
       <rect x="0" y="0" width="468" height="220" rx="14" fill="url(#boxBg)" stroke="#8FBAB0" stroke-opacity="0.2" stroke-width="1"/>
 
       <text x="26" y="34" class="sec-title">RECENT PROJECTS</text>
-      <text x="26" y="54" class="sec-sub">Recently updated repositories</text>
 
-      <!-- Repo 1: pizzahub -->
-      <text x="26" y="88" class="proj-name">pizzahub</text>
-      <text x="26" y="105" class="proj-desc">Full-stack pizza ordering and delivery platform...</text>
-      <text x="442" y="88" text-anchor="end" class="proj-meta">★ 0  ·  ⑂ 0</text>
+      <!-- Project 1 -->
+      <g transform="translate(26, 56)">
+        <rect x="0" y="0" width="416" height="42" rx="9" fill="#0B1E25" stroke="#8FBAB0" stroke-opacity="0.16"/>
+        <circle cx="18" cy="21" r="3.2" fill="#C49A62"/>
+        <text x="34" y="26" class="proj-name">pizzahub</text>
+        <text x="398" y="25" text-anchor="end" class="proj-tag">TypeScript · ★ 0</text>
+      </g>
 
-      <!-- Repo 2: unitevia -->
-      <text x="26" y="136" class="proj-name">unitevia</text>
-      <text x="26" y="153" class="proj-desc">Community-driven platform to create &amp; join events...</text>
-      <text x="442" y="136" text-anchor="end" class="proj-meta">★ 0  ·  ⑂ 0</text>
+      <!-- Project 2 -->
+      <g transform="translate(26, 108)">
+        <rect x="0" y="0" width="416" height="42" rx="9" fill="#0B1E25" stroke="#8FBAB0" stroke-opacity="0.16"/>
+        <circle cx="18" cy="21" r="3.2" fill="#8FBAB0"/>
+        <text x="34" y="26" class="proj-name">unitevia</text>
+        <text x="398" y="25" text-anchor="end" class="proj-tag">TypeScript · ★ 0</text>
+      </g>
 
-      <!-- Repo 3: bazar-dor -->
-      <text x="26" y="184" class="proj-name">bazar-dor</text>
-      <text x="26" y="201" class="proj-desc">Market price tracking web app for daily essentials...</text>
-      <text x="442" y="184" text-anchor="end" class="proj-meta">★ 0  ·  ⑂ 0</text>
+      <!-- Project 3 -->
+      <g transform="translate(26, 160)">
+        <rect x="0" y="0" width="416" height="42" rx="9" fill="#0B1E25" stroke="#8FBAB0" stroke-opacity="0.16"/>
+        <circle cx="18" cy="21" r="3.2" fill="#C49A62"/>
+        <text x="34" y="26" class="proj-name">bazar-dor</text>
+        <text x="398" y="25" text-anchor="end" class="proj-tag">TypeScript · ★ 0</text>
+      </g>
     </g>
 
     <!-- Bottom Card Metadata -->
-    <text x="56" y="634" class="foot-txt">github.com/webrakib16</text>
-    <text x="1144" y="634" text-anchor="end" class="foot-txt">Live stats from GitHub</text>
+    <text x="56" y="606" class="foot-txt">github.com/webrakib16</text>
+    <text x="1144" y="606" text-anchor="end" class="foot-txt">Live stats from GitHub</text>
   </g>
 </svg>

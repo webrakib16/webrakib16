@@ -60,7 +60,7 @@
   <img src="./assets/sec-activity.svg" alt="GitHub Activity" />
 </h2>
 
-<img width="100%" src="./assets/activity.svg?v=3" alt="AKIB RAKIB — Development Activity" />
+<img width="100%" src="./assets/activity.svg?v=4" alt="AKIB RAKIB — Development Activity" />
 
 <img width="100%" src="./assets/divider.svg" alt="" />
 
